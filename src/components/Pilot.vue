@@ -138,14 +138,13 @@ import lancerData from '@massif/lancer-data'
 import ktbData from 'lancer-ktb-data'
 import nrfawData from 'lancer-nrfaw-data'
 import longrimData from 'lancer-longrim-data'
+import dustgraveData from '@/assets/LCPs/dustgrave-data'
+import osrData from '@/assets/LCPs/osr-data'
+import owsData from '@/assets/LCPs/ows-data'
+import sotwData from '@/assets/LCPs/sotw-data'
+import ssmrData from '@/assets/LCPs/ssmr-data'
+import terkData from '@/assets/LCPs/terk-mech-and-tech'
 
-import wallflowerData from '@/assets/LCPs/wallflower-data-2.0.5'
-/*Append the datasets within computed if your LCP has new items.
-EX:
-pilotGear() {
-  return [...lancerData.pilot_gear, ...wallflowerData.pilot_gear]
-},
-*/
 
 import PilotModal from '@/components/modals/PilotModal.vue'
 import MechModal from '@/components/modals/MechModal.vue'
@@ -185,16 +184,16 @@ export default {
       return `/mechs/${this.pilot.callsign.toUpperCase()}.webp`
     },
     pilotGear() {
-      return [...lancerData.pilot_gear]
+      return [...lancerData.pilot_gear, ...dustgraveData.pilot_gear, ...sotwData.pilot_gear, ...ssmrData.pilot_gear]
     },
     mechWeapons() {
-      return [...lancerData.weapons, ...ktbData.weapons, ...nrfawData.weapons, ...longrimData.weapons]
+      return [...lancerData.weapons, ...ktbData.weapons, ...nrfawData.weapons, ...longrimData.weapons, ...dustgraveData.weapons, ...osrData.weapons, ...ssmrData.weapons, ...terkData.weapons]
     },
     mechSystems() {
-      return [...lancerData.systems, ...ktbData.systems, ...nrfawData.systems, ...longrimData.systems]
+      return [...lancerData.systems, ...ktbData.systems, ...nrfawData.systems, ...longrimData.systems, ...dustgraveData.systems, ...osrData.systems, ...owsData.systems, ...sotwData.systems, ...ssmrData.systems, ...terkData.systems]
     },
     talents() {
-      return [...lancerData.talents, ...ktbData.talents, ...nrfawData.talents, ...longrimData.talents]
+      return [...lancerData.talents, ...ktbData.talents, ...nrfawData.talents, ...longrimData.talents, ...dustgraveData.talents, ...osrData.talents, ...ssmrData.talents]
     },
     skills() {
       return [...lancerData.skills]    
@@ -203,7 +202,7 @@ export default {
       return [...ktbData.bonds]
     },
     frames() {
-      return [...lancerData.frames, ...ktbData.frames, ...nrfawData.frames, ...longrimData.frames]
+      return [...lancerData.frames, ...ktbData.frames, ...nrfawData.frames, ...longrimData.frames, ...dustgraveData.frames, ...osrData.frames, ...owsData.frames, ...sotwData.frames, ...ssmrData.frames, ...terkData.frames]
     },
     mechManufacturerIcon() {
       if (this.activeMech.manufacturer)
