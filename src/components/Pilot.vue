@@ -143,7 +143,7 @@ import osrData from '@massif/osr-data'
 import owsData from '@massif/ows-data'
 import sotwData from '@massif/sotw-data'
 import ssmrData from '@massif/ssmr-data'
-import terkData from '@assets/LCPs/terk-mech-and-tech'
+import terkData from '@/assets/LCPs/terk-mech-and-tech'
 
 
 import PilotModal from '@/components/modals/PilotModal.vue'
