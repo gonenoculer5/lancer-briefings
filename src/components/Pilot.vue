@@ -78,7 +78,7 @@
             </div>
             <div style="width:100%">
               BIOMETRIC RECORD VALID [[{{ randomNumber(14, 22) }}PB]]<br />
-              OHM C//{{ timeStamp(pilot.lastModified) }}
+              OHM C//{{ timeStamp(pilot.save.lastModified) }}
             </div>
           </div>
         </div>
@@ -135,15 +135,15 @@
 <script>
 import 'external-svg-loader'
 import lancerData from '@massif/lancer-data'
-import ktbData from 'lancer-ktb-data'
-import nrfawData from 'lancer-nrfaw-data'
-import longrimData from 'lancer-longrim-data'
-import dustgraveData from '@/assets/LCPs/dustgrave-data'
-import osrData from '@/assets/LCPs/osr-data'
-import owsData from '@/assets/LCPs/ows-data'
-import sotwData from '@/assets/LCPs/sotw-data'
-import ssmrData from '@/assets/LCPs/ssmr-data'
-import terkData from '@/assets/LCPs/terk-mech-and-tech'
+import ktbData from '@massif/ktb-data'
+import nrfawData from '@massif/wallflower-data'
+import longrimData from '@massif/long-rim-data'
+import dustgraveData from '@massif/dustgrave-data'
+import osrData from '@massif/osr-data'
+import owsData from '@massif/ows-data'
+import sotwData from '@massif/sotw-data'
+import ssmrData from '@massif/ssmr-data'
+import terkData from '@massif/terk-mech-and-tech'
 
 
 import PilotModal from '@/components/modals/PilotModal.vue'
@@ -187,7 +187,7 @@ export default {
       return [...lancerData.pilot_gear, ...dustgraveData.pilot_gear, ...sotwData.pilot_gear, ...ssmrData.pilot_gear]
     },
     mechWeapons() {
-      return [...lancerData.weapons, ...ktbData.weapons, ...nrfawData.weapons, ...longrimData.weapons, ...dustgraveData.weapons, ...osrData.weapons, ...ssmrData.weapons, ...terkData.weapons]
+      return [...lancerData.weapons, ...ktbData.weapons, ...nrfawData.weapons, ...longrimData.weapons, ...dustgraveData.weapons, ...osrData.weapons, ...owsData.weapons, ...sotwData.weapons, ...ssmrData.weapons, ...terkData.weapons]
     },
     mechSystems() {
       return [...lancerData.systems, ...ktbData.systems, ...nrfawData.systems, ...longrimData.systems, ...dustgraveData.systems, ...osrData.systems, ...owsData.systems, ...sotwData.systems, ...ssmrData.systems, ...terkData.systems]
@@ -199,7 +199,7 @@ export default {
       return [...lancerData.skills]    
     },
     bonds() {
-      return [...ktbData.bonds]
+      return [...ktbData.bonds, ...sotwData.bonds]
     },
     frames() {
       return [...lancerData.frames, ...ktbData.frames, ...nrfawData.frames, ...longrimData.frames, ...dustgraveData.frames, ...osrData.frames, ...owsData.frames, ...sotwData.frames, ...ssmrData.frames, ...terkData.frames]
@@ -248,7 +248,7 @@ export default {
       })
     },
     getActiveMech() {
-      const activeMechID = this.pilot.state.active_mech_id
+      const activeMechID = this.pilot.favorite_mech
       const mech = this.pilot.mechs.find((obj) => {
         return obj.id === activeMechID
       })
