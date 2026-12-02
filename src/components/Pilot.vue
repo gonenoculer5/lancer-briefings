@@ -144,6 +144,7 @@ import owsData from '@massif/ows-data'
 import sotwData from '@massif/sotw-data'
 import ssmrData from '@massif/ssmr-data'
 import terkData from '@/assets/LCPs/terk-mech-and-tech'
+import bmData from '@/assets/LCPs/burning-memories'
 
 
 import PilotModal from '@/components/modals/PilotModal.vue'
@@ -187,13 +188,13 @@ export default {
       return [...lancerData.pilot_gear, ...dustgraveData.pilot_gear, ...sotwData.pilot_gear, ...ssmrData.pilot_gear]
     },
     mechWeapons() {
-      return [...lancerData.weapons, ...ktbData.weapons, ...nrfawData.weapons, ...longrimData.weapons, ...dustgraveData.weapons, ...osrData.weapons, ...owsData.weapons, ...sotwData.weapons, ...ssmrData.weapons, ...terkData.weapons]
+      return [...lancerData.weapons, ...ktbData.weapons, ...nrfawData.weapons, ...longrimData.weapons, ...dustgraveData.weapons, ...osrData.weapons, ...owsData.weapons, ...sotwData.weapons, ...ssmrData.weapons, ...terkData.weapons, ...bmData.weapons]
     },
     mechSystems() {
-      return [...lancerData.systems, ...ktbData.systems, ...nrfawData.systems, ...longrimData.systems, ...dustgraveData.systems, ...osrData.systems, ...owsData.systems, ...sotwData.systems, ...ssmrData.systems, ...terkData.systems]
+      return [...lancerData.systems, ...ktbData.systems, ...nrfawData.systems, ...longrimData.systems, ...dustgraveData.systems, ...osrData.systems, ...owsData.systems, ...sotwData.systems, ...ssmrData.systems, ...terkData.systems, ...bmData.systems]
     },
     talents() {
-      return [...lancerData.talents, ...ktbData.talents, ...nrfawData.talents, ...longrimData.talents, ...dustgraveData.talents, ...osrData.talents, ...ssmrData.talents]
+      return [...lancerData.talents, ...ktbData.talents, ...nrfawData.talents, ...longrimData.talents, ...dustgraveData.talents, ...osrData.talents, ...ssmrData.talents, ...bmData.talents]
     },
     skills() {
       return [...lancerData.skills]    
@@ -202,7 +203,7 @@ export default {
       return [...ktbData.bonds, ...sotwData.bonds]
     },
     frames() {
-      return [...lancerData.frames, ...ktbData.frames, ...nrfawData.frames, ...longrimData.frames, ...dustgraveData.frames, ...osrData.frames, ...owsData.frames, ...sotwData.frames, ...ssmrData.frames, ...terkData.frames]
+      return [...lancerData.frames, ...ktbData.frames, ...nrfawData.frames, ...longrimData.frames, ...dustgraveData.frames, ...osrData.frames, ...owsData.frames, ...sotwData.frames, ...ssmrData.frames, ...terkData.frames, ...bmData.frames]
     },
     mechManufacturerIcon() {
       if (this.activeMech.manufacturer)

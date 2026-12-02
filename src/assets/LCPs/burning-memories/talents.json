@@ -1,0 +1,47 @@
+[
+  {
+    "id": "7589a05e-0e7e-4770-964b-b4cb668f07a2",
+    "name": "Orchestrator",
+    "terse": "Improve all of your save effects, and spread debuffs around.",
+    "description": "<div>The most powerful tech and weaponry mean nothing if they can never be brought to bear. This doctrine is one for which Kasiandr Fabros is a faithful apostle, rearranging and debilitating opposing forces with a deft virtuosity. Heavy chains, jamming drones, and disruptor rounds gild her arsenal, leaving her enemies struggling to find purchase. Why should they expect her to fight fairly? They're not even playing the same game.</div>",
+    "ranks": [
+      {
+        "name": "Scherzo",
+        "description": "<div>1/round when you force a save, you may push the character that failed the save 2 spaces in any direction.</div>",
+        "exclusive": false
+      },
+      {
+        "name": "Marcato",
+        "description": "<div>When you force a check or save against a hostile character with Lock On, you may consume the Lock On to add +1 Difficulty to that check or save.</div>",
+        "exclusive": false
+      },
+      {
+        "name": "Canon",
+        "description": "<div>Gain a d6 Maestro die, starting at 1. Whenever a hostile character fails a save that you forced, tick up the die by 1. While the Maestro die is at 6, you may reset it to 1 as a reaction to select a character with a condition that was not caused by themselves in Range 10; another character of your choice within Range 5 of the first character gains the same condition until the end of their next turn.<br><span>The Maestro die persists between rests but resets to 1 during a Full Repair.</span></div>",
+        "actions": [
+          {
+            "name": "Duplicate Condition",
+            "activation": "Reaction",
+            "detail": "<div><span>Reset the Maestro Die to 1, then select a character with a condition that was not caused by themselves in Range 10; another character of your choice within Range 5 of the first character gains the same condition until the end of their next turn.</span></div>",
+            "pilot": false,
+            "synergy_locations": [],
+            "tech_attack": false,
+            "frequency": "1/round",
+            "init": "",
+            "trigger": "<div>The Maestro Die is at 6.</div>"
+          }
+        ],
+        "counters": [
+          {
+            "id": "ffc4eab4-4fa9-4bc9-a1e5-83d14e7cdf7a",
+            "name": "Maestro Die",
+            "min": "1",
+            "max": "6",
+            "default_value": "1"
+          }
+        ],
+        "exclusive": false
+      }
+    ]
+  }
+]

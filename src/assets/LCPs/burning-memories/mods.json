@@ -1,0 +1,22 @@
+[
+  {
+    "id": "e8216e22-a7d8-4c87-846c-d45205360ded",
+    "name": "Sidewinder Mod",
+    "source": "SSC",
+    "license": "MACULINEON",
+    "license_id": "aaaff53a-73bb-4500-a8e1-974ff3dca8e8",
+    "license_level": 2,
+    "effect": "<div>The weapon this mod is equipped to gains “On Hit: 1/round, choose one; you inflict Lock On on your target, or they become unable to use reactions, do not cause Engagement, and do not count as an obstruction for your allied characters until the end of their next turn.”</div>",
+    "sp": "2",
+    "description": "<div>A system-integrated modification of the same tech implemented in the Volta, the Sidewinder Weapon Modification features a toggleable resonance selector for targeting an array of ECM suites.</div>",
+    "added_damage": [],
+    "added_range": [],
+    "tags": [
+      {
+        "id": "tg_unique",
+        "name": "UNIQUE",
+        "description": "This weapon or system cannot be duplicated – each character can only have one copy of it installed at a time."
+      }
+    ]
+  }
+]

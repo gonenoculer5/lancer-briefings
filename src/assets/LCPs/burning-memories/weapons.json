@@ -1,0 +1,752 @@
+[
+  {
+    "id": "00f6bddf-5cf1-43ec-a5da-15f562e649f1",
+    "name": "Thronebreaker",
+    "description": "<div><em>\"Of what strength is the pen when a blade is at the author's throat? Come! Show me the might of spilled ink, and I will show you the might of spilled blood.\"</em></div>",
+    "effect": "<div><strong>Outnumbered: </strong>This weapon gains +2 Threat.<br><strong>Battered:</strong> 1/round, gain (Grit+2) Overshield on a hit with this weapon.</div>",
+    "mount": "Heavy",
+    "type": "Melee",
+    "cost": 1,
+    "barrage": true,
+    "skirmish": true,
+    "no_mods": true,
+    "damage": [
+      {
+        "type": "Kinetic",
+        "val": "5"
+      }
+    ],
+    "range": [
+      {
+        "type": "Threat",
+        "val": 1
+      }
+    ],
+    "sp": 0,
+    "tags": [
+      {
+        "id": "tg_reliable",
+        "val": 2
+      },
+      {
+        "id": "tg_outnumbered",
+        "val": null
+      },
+      {
+        "id": "tg_battered",
+        "val": null
+      }
+    ],
+    "profiles": []
+  },
+  {
+    "id": "8e4cffd8-5f30-453a-a528-a69421317aed",
+    "name": "Photokinetic Projector",
+    "source": "IPS-N",
+    "license": "SIEGEL",
+    "license_id": "a355a0db-bd23-473c-be9b-f840161504b6",
+    "license_level": 1,
+    "description": "<div>Initially considered a failed experiment in pre-emptive casualty reduction technology due to inconsistent combat performance, the RPK-799 Photokinetic Projector was mothballed in the prototype stage, until a newer member of the reformist engineers, under heavy influence from a local alcoholic beverage consisting of insectoid plasma and psychedelics, proposed the emission of a crude electronic \"paint\" payload. The results yielded were spectacular; upon detonation, wave-feedback from a newly added short term target designator could now apply an impressive photokinetic force, amplified by nearby friendly e-signatures.</div>",
+    "mount": "Main",
+    "type": "Rifle",
+    "sp": 0,
+    "effect": "<div></div>",
+    "barrage": true,
+    "skirmish": true,
+    "on_attack": "<div>If your target is within Range 5 of an <strong>Outnumbered </strong>or <strong>Battered </strong>allied character, this weapon gains <strong>Seeking </strong>and <strong>+2 Knockback</strong>.</div>",
+    "damage": [
+      {
+        "type": "Energy",
+        "val": "1d3+1"
+      }
+    ],
+    "range": [
+      {
+        "type": "Range",
+        "val": 10
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_knockback",
+        "name": "KNOCKBACK {VAL}",
+        "description": "On a hit, the user may choose to knock their target {VAL} spaces in a straight line directly away from the point of origin (e.g., the attacking mech or the center of a Blast). Multiple Knockback effects stack with each other. This means that an attack made with a Knockback 1 weapon and a talent that grants Knockback 1 counts as having Knockback 2.",
+        "val": 2
+      }
+    ]
+  },
+  {
+    "id": "806a25a9-a3d8-41af-ac90-629a9aa74d95",
+    "name": "Dissension-Caliber Bruiser Barrels",
+    "source": "IPS-N",
+    "license": "SIEGEL",
+    "license_id": "a355a0db-bd23-473c-be9b-f840161504b6",
+    "license_level": 2,
+    "description": "<div>A breakthrough development in the pursuit of low-collateral, high impact CQC weaponry produced an ultra-low-profile integrated shotgun, which comes packed with two-stage kinetic impactor ammunition. Storing the energy of target collision to release a directed, secondary charge, precise placement of these munitions can have catastrophic effects on vulnerable internal systems.</div>",
+    "mount": "Auxiliary",
+    "type": "CQB",
+    "sp": 0,
+    "barrage": true,
+    "skirmish": true,
+    "cost": 1,
+    "on_crit": "<div>Your target takes +1 Difficulty on all checks and saves until the end of their next turn.</div>",
+    "damage": [
+      {
+        "type": "Kinetic",
+        "val": "1d3"
+      }
+    ],
+    "range": [
+      {
+        "type": "Range",
+        "val": 5
+      }
+    ]
+  },
+  {
+    "id": "23ea327b-cbd2-485e-9825-a8497d379f51",
+    "name": "M.R.C. \"Absolver\" Gauntlets",
+    "source": "IPS-N",
+    "license": "SIEGEL",
+    "license_id": "a355a0db-bd23-473c-be9b-f840161504b6",
+    "license_level": 3,
+    "description": "<div>The sole remaining evidence of the implementation of the Saladin's hardlight technology, the Macro Reconstitutor Gauntlets utilize the force of impact to charge a mech's coldcore reactor, dispersing a short-range yet sturdy personal barrier proportional to the output. Recursive dampeners soften weapon impacts to prevent damage to the onboard generators, however, these dampeners also recursively feed energy back to the mech in a hyper-efficient loop.</div>",
+    "mount": "Main",
+    "type": "Melee",
+    "sp": 1,
+    "effect": "<div>1/round on a hit with this weapon, you may grant 2 Overshield to an allied character within Range 5. If you do this, you also gain 2 Overshield.</div>",
+    "barrage": true,
+    "skirmish": true,
+    "cost": 1,
+    "damage": [
+      {
+        "type": "Kinetic",
+        "val": "1d6+2"
+      }
+    ],
+    "range": [
+      {
+        "type": "Threat",
+        "val": 1
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_unique",
+        "val": null
+      }
+    ]
+  },
+  {
+    "id": "4e25aee5-13fa-43d5-90fa-05b55767e444",
+    "name": "Mastery's Divine Burden",
+    "source": "IPS-N",
+    "license": "ATTILA",
+    "license_id": "9f649b86-7459-44f7-8a08-39a2e217891c",
+    "license_level": 3,
+    "description": "<div><em>\"A bitter shame that you learned such a valuable lesson only at your final breath. But do not let your death be tainted by remorse; there is great honor in the full comprehension of one's station.\"</em></div>",
+    "mount": "Superheavy",
+    "type": "Melee",
+    "sp": 0,
+    "effect": "<div>On a missed attack with this weapon, if your target is Prone, you still deal damage as though your attack was a hit.</div>",
+    "barrage": true,
+    "skirmish": true,
+    "cost": 1,
+    "damage": [
+      {
+        "type": "Kinetic",
+        "val": "3d6+4"
+      }
+    ],
+    "range": [
+      {
+        "type": "Threat",
+        "val": 3
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_inaccurate",
+        "val": null
+      }
+    ]
+  },
+  {
+    "id": "f7002f1b-5c38-48ab-af84-04d52d9c30f5",
+    "name": "Phase Magnum",
+    "source": "SSC",
+    "license": "PHAON CRESCENT",
+    "license_id": "0fe39d53-fb4a-4b1a-9f59-7191064ceba8",
+    "license_level": 1,
+    "description": "<div>This oversized semi-automatic sidearm has a state of the art inbuilt rate-of-fire modulator, which can be deactivated to rapidly unload a full volley of explosive ammunition to take advantage of enemy vulnerabilities. The sizable recoil and high downtime of the weapon when disengaging this modulator have led to it garnering a difficult reputation, though pilots that can make great use of it often gain respect amongst their peers in equal measure.</div>",
+    "mount": "Auxiliary",
+    "type": "Cannon",
+    "sp": 0,
+    "profiles": [
+      {
+        "name": "Standard",
+        "barrage": true,
+        "skirmish": true,
+        "on_attack": "<div>Choose to fire in Standard mode or Double-Tap mode.</div>",
+        "damage": [
+          {
+            "type": "Explosive",
+            "val": "1d3"
+          }
+        ],
+        "range": [
+          {
+            "type": "Range",
+            "val": 5
+          }
+        ]
+      },
+      {
+        "name": "Double-Tap",
+        "effect": "<div>This weapon makes two attacks at a time, targeting either the same target or two different ones. Only the first attack can deal bonus damage.</div>",
+        "barrage": true,
+        "skirmish": true,
+        "on_attack": "<div>Choose to fire in Standard mode or Double-Tap mode.</div>",
+        "damage": [
+          {
+            "type": "Explosive",
+            "val": "1d3"
+          }
+        ],
+        "range": [
+          {
+            "type": "Range",
+            "val": 5
+          }
+        ],
+        "tags": [
+          {
+            "id": "tg_ap",
+            "name": "ARMOR-PIERCING (AP)",
+            "description": "Damage dealt by this weapon ignores Armor."
+          },
+          {
+            "id": "tg_loading",
+            "name": "LOADING",
+            "description": "This weapon must be reloaded after each use. Mechs can reload with Stabilize and some systems."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "e80d0652-841c-478e-b51c-bd5fa024af77",
+    "name": "Unreality Blade",
+    "source": "SSC",
+    "license": "PHAON CRESCENT",
+    "license_id": "0fe39d53-fb4a-4b1a-9f59-7191064ceba8",
+    "license_level": 2,
+    "description": "<div>The Unreality Blade is Exotic Materials’ attempt to create a general purpose combined arms platform, capable of consistently high performance at both mid-range and danger-close. An extravagantly designed tactical sword conceals strange generators inside the hilt, which are capable of ejecting waves of plasma with lethal precision at engagement avoidant targets with a mere swing of the blade. Union is investigating links between these generators and recent EXMAT's forays into Firmament technology, but so far the outfit’s machinations have remained elusive.</div>",
+    "mount": "Main",
+    "type": "Melee",
+    "sp": 0,
+    "effect": "<div>Attacking with this weapon normally does not consume Limited charges. When attacking with this weapon, you may expend a charge to instead make an attack from up to Range 10. You choose whether this is counted as a melee or a ranged attack, but the attack respects cover as though it was a ranged attack regardless of your choice.</div><div>This weapon is a valid target for destruction even when it has no Limited charges remaining.</div>",
+    "barrage": true,
+    "skirmish": true,
+    "cost": 1,
+    "damage": [
+      {
+        "type": "Energy",
+        "val": "1d6+1"
+      }
+    ],
+    "range": [
+      {
+        "type": "Threat",
+        "val": 1
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_limited",
+        "val": 4
+      }
+    ]
+  },
+  {
+    "id": "8e3d2214-878d-4c89-b133-11ad06f17b4b",
+    "name": "Volta Shortblade",
+    "source": "SSC",
+    "license": "MACULINEON",
+    "license_id": "aaaff53a-73bb-4500-a8e1-974ff3dca8e8",
+    "license_level": 1,
+    "description": "<div>Typically a short ranged melee implement, the Volta is a \"designer\" weapon that utilizes modifiable resonance frequencies to select between multiple targeted actuator-locking disruption profiles.</div>",
+    "mount": "Main",
+    "type": "Melee",
+    "sp": 0,
+    "barrage": true,
+    "skirmish": true,
+    "cost": 1,
+    "on_crit": "<div>On Crit: Choose one; your target is knocked Prone, or they become Immobilized until the end of their next turn.</div>",
+    "damage": [
+      {
+        "type": "Kinetic",
+        "val": "1d6"
+      }
+    ],
+    "range": [
+      {
+        "type": "Threat",
+        "val": 1
+      }
+    ]
+  },
+  {
+    "id": "c65cbbe3-2116-4f7a-a1b9-5b3d9e835944",
+    "name": "CR-66 Shotgun",
+    "source": "SSC",
+    "license": "MACULINEON",
+    "license_id": "aaaff53a-73bb-4500-a8e1-974ff3dca8e8",
+    "license_level": 2,
+    "description": "<div>The Call/Response Shotgun contains a rudimentary onboard impact-analysis comp-con, which analyzes unique weapon signatures and then rapidly modifies the weapon via a series of miniature printers to replicate a similar impact profile.</div>",
+    "mount": "Main",
+    "type": "CQB",
+    "sp": 0,
+    "effect": "<div>When you attack with another weapon that has an “On Attack”, “On Hit”, or “On Crit” effect, you may grant this weapon the same effect. Additional effects copied in this way overwrite existing ones, and this weapon loses its copied effect after you attack with it. If the copied effect would cause you to make secondary attacks, the effect disappears after making all secondary attacks.</div>",
+    "barrage": true,
+    "skirmish": true,
+    "cost": 1,
+    "damage": [
+      {
+        "type": "Kinetic",
+        "val": "1d6+1"
+      }
+    ],
+    "range": [
+      {
+        "type": "Range",
+        "val": 3
+      },
+      {
+        "type": "Threat",
+        "val": 3
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_unique",
+        "name": "Unique",
+        "description": "This weapon or system cannot be duplicated – each character can only have one copy of it installed at a time."
+      }
+    ]
+  },
+  {
+    "id": "5de974d9-3c3c-4141-ac6a-ad162c035302",
+    "name": "Mind Spike Nexus",
+    "source": "HORUS",
+    "license": "CHTHONIAN",
+    "license_id": "58a7e5cd-e8cd-4525-bb98-1ae24d8a7829",
+    "license_level": 1,
+    "description": "<div><em>\"YOUR IGNORANCE IS YOUR GREATEST FOLLY, AND IS YOUR GREATEST BLESSING. YOU GRASP FEEBLY TO BRIDGE THE DIVIDE; THINK YE NOT THAT THE SHORES SHOULD NEVER MEET? STUMBLE NO LONGER; THE MAW YAWNS BEFORE YOU. TURN YE NOT AWAY FROM IT.\"</em></div>",
+    "mount": "Auxiliary",
+    "type": "Nexus",
+    "sp": 0,
+    "effect": "<div>This weapon treats characters under the effects of Slowed, Impaired, Immobilized, Jammed, or Stunned as Shredded.</div>",
+    "barrage": true,
+    "skirmish": true,
+    "cost": 1,
+    "damage": [
+      {
+        "type": "Kinetic",
+        "val": "1d3"
+      }
+    ],
+    "range": [
+      {
+        "val": 5,
+        "type": "Range"
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_smart",
+        "val": null
+      }
+    ]
+  },
+  {
+    "id": "9f427a43-2441-423f-8fc0-97834a22ec39",
+    "name": "Segmented Flexor Extrusion",
+    "source": "HORUS",
+    "license": "CHTHONIAN",
+    "license_id": "58a7e5cd-e8cd-4525-bb98-1ae24d8a7829",
+    "license_level": 2,
+    "description": "<div><em>\"FEAR NOT THE SURETY OF MY TOUCH. I AM THE FERRYMAN OF THE PATH WHICH ALL THINGS TRAVEL. EVEN IF YOU WALK ALONE, I WILL BE YOUR GUIDE.\"</em></div>",
+    "mount": "Main",
+    "type": "Melee",
+    "sp": 0,
+    "effect": "<div>On your turn, Knockback from this weapon may be applied in any direction.</div>",
+    "barrage": true,
+    "skirmish": true,
+    "cost": 1,
+    "damage": [
+      {
+        "type": "Kinetic",
+        "val": "1d6"
+      }
+    ],
+    "range": [
+      {
+        "type": "Threat",
+        "val": 3
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_knockback",
+        "val": 2
+      }
+    ]
+  },
+  {
+    "id": "18d3c4b2-4ea7-49cd-b182-ab7f29cd82b3",
+    "name": "Overkiller Light Cannon",
+    "source": "HORUS",
+    "license": "SHRIEKER",
+    "license_id": "57289a75-3e4b-4ca1-b0e0-29af20d35c5b",
+    "license_level": 1,
+    "description": "<div><em>\"Those thermal snapshots can't be right...is that saying 5 trillion K? There's no way it could sustain- it should be atomized by now. What the hell is going on?\"</em></div>",
+    "mount": "Auxiliary",
+    "type": "Cannon",
+    "sp": 0,
+    "effect": "<div>This weapon triggers Overkill on rolls of 1 and 2.</div>",
+    "barrage": true,
+    "skirmish": true,
+    "cost": 1,
+    "damage": [
+      {
+        "type": "Explosive",
+        "val": "1d6"
+      }
+    ],
+    "range": [
+      {
+        "type": "Range",
+        "val": 12
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_inaccurate",
+        "val": null
+      },
+      {
+        "id": "tg_overkill",
+        "val": null
+      },
+      {
+        "id": "tg_heat_self",
+        "name": "HEAT {VAL} (SELF)",
+        "description": "Immediately after using this weapon or system, the user takes {VAL} Heat.",
+        "val": 1
+      }
+    ]
+  },
+  {
+    "id": "fc6bc5d9-5b3f-4e8e-98d4-6ba842633df5",
+    "name": "Baleful Gaze of Apep",
+    "source": "HORUS",
+    "license": "SHRIEKER",
+    "license_id": "57289a75-3e4b-4ca1-b0e0-29af20d35c5b",
+    "license_level": 2,
+    "description": "<div><em>\"After-action report, damage observation twelve: Perfectly circular hole in left torso. Diameter thirty-five centimeters. Radial matter shows no sign of melting; indicates sublimation was instantaneous.\"</em></div>",
+    "mount": "Main",
+    "type": "Rifle",
+    "sp": 0,
+    "effect": "<div>This weapon can only be used while in the Danger Zone.</div>",
+    "barrage": true,
+    "skirmish": true,
+    "cost": 1,
+    "damage": [
+      {
+        "type": "Kinetic",
+        "val": "2d6"
+      }
+    ],
+    "range": [
+      {
+        "type": "Range",
+        "val": 10
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_overkill",
+        "val": null
+      },
+      {
+        "id": "tg_danger_zone",
+        "name": "DANGER ZONE",
+        "description": "This system, talent, or weapon can only be used if the user is in the Danger Zone (Heat equal to at least half of their Heat Cap)."
+      },
+      {
+        "id": "tg_heat_self",
+        "name": "HEAT {VAL} (SELF)",
+        "description": "Immediately after using this weapon or system, the user takes {VAL} Heat.",
+        "val": 1
+      }
+    ]
+  },
+  {
+    "id": "a9925efa-ad18-4594-8131-e4cc92adafde",
+    "name": "Twice-Offered Hand",
+    "source": "HORUS",
+    "license": "SHRIEKER",
+    "license_id": "57289a75-3e4b-4ca1-b0e0-29af20d35c5b",
+    "license_level": 3,
+    "description": "<div><em>\"After-action report, damage observation twenty-nine: batteries and heat sinks in an advanced state of thermally-induced decomposition. Perforation and fractures indicate simultaneous heavy impact trauma.\"</em></div>",
+    "mount": "Main",
+    "type": "Launcher",
+    "sp": 0,
+    "barrage": true,
+    "skirmish": true,
+    "cost": 1,
+    "on_attack": "<div>You may additionally make a Quick Tech as a free action against your target, even if they are outside your Sensor range and/or line of sight. Your target must be a valid target for this weapon to make this Quick Tech.</div>",
+    "damage": [
+      {
+        "type": "Explosive",
+        "val": "1d3+1"
+      }
+    ],
+    "range": [
+      {
+        "type": "Range",
+        "val": 10
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_loading",
+        "val": null
+      }
+    ]
+  },
+  {
+    "id": "63bfaf8f-0ad0-49e1-86f7-9a9a2991bf83",
+    "name": "Dialogue Nexus",
+    "source": "HA",
+    "license": "AQUINAS",
+    "license_id": "f9af7509-383d-4cba-8820-c00f40f13bcf",
+    "license_level": 1,
+    "description": "<div>The Dialogue Nexus is the Armory's take on GMS's own Light Nexus, trading sophisticated e-war targeting suites for a more robust and consistent impact profile.</div>",
+    "mount": "Auxiliary",
+    "type": "Nexus",
+    "sp": 0,
+    "effect": "<div>This weapon ignores Invisible.</div>",
+    "barrage": true,
+    "skirmish": true,
+    "cost": 1,
+    "damage": [
+      {
+        "type": "Energy",
+        "val": 2
+      }
+    ],
+    "range": [
+      {
+        "type": "Range",
+        "val": 8
+      }
+    ]
+  },
+  {
+    "id": "02918d64-5647-43e5-9d33-8b28ffa4f28a",
+    "name": "MRTC Shaper Cannon",
+    "source": "HA",
+    "license": "AQUINAS",
+    "license_id": "f9af7509-383d-4cba-8820-c00f40f13bcf",
+    "license_level": 2,
+    "description": "<div>Designed for use in dense urban engagements, each round of the Mid-range Target Cognizant Shaper Cannon's cluster ammunition is loaded with an advanced onboard FCS, allowing for rapid target acquisition and spread redirection up until the point of detonation.</div>",
+    "mount": "Main",
+    "type": "Cannon",
+    "sp": 0,
+    "barrage": true,
+    "skirmish": true,
+    "cost": 1,
+    "on_attack": "<div>You may exclude any number of allied characters in the target area from being targeted by this weapon.</div>",
+    "damage": [
+      {
+        "type": "Explosive",
+        "val": "1d6"
+      },
+      {
+        "type": "Heat",
+        "val": 1
+      }
+    ],
+    "range": [
+      {
+        "type": "Range",
+        "val": 8
+      },
+      {
+        "type": "Blast",
+        "val": 1
+      }
+    ]
+  },
+  {
+    "id": "da2af1cf-fad4-4db3-bdad-1a85e0ed8ded",
+    "name": "Raijin CG-DMR",
+    "source": "HA",
+    "license": "FUJITA",
+    "license_id": "1f5bdba5-cc47-4175-b681-a2b2eac70237",
+    "license_level": 2,
+    "description": "<div>A premier solution to heavy defilade engagements, the Raijin employs a two-stage targeting system to first excite airborne particles, then direct a \"cloud-to-ground\" discharge from the now electromagnetically-charged source media towards a designated target.</div>",
+    "mount": "Main",
+    "type": "Rifle",
+    "sp": 0,
+    "effect": "<div>This weapon’s attacks and damage never trigger reactions from hostile characters.</div>",
+    "barrage": true,
+    "skirmish": true,
+    "cost": 1,
+    "damage": [
+      {
+        "type": "Energy",
+        "val": "1"
+      },
+      {
+        "type": "Burn",
+        "val": "3"
+      }
+    ],
+    "range": [
+      {
+        "type": "Range",
+        "val": 15
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_smart",
+        "val": null
+      },
+      {
+        "id": "tg_seeking",
+        "val": null
+      },
+      {
+        "id": "tg_heat_self",
+        "val": 3
+      }
+    ]
+  },
+  {
+    "id": "afcff2e4-3b2a-4b4b-b353-ba37f97cc8d4",
+    "name": "Heavy Sleet Nexus",
+    "source": "HA",
+    "license": "FUJITA",
+    "license_id": "1f5bdba5-cc47-4175-b681-a2b2eac70237",
+    "license_level": 3,
+    "description": "<div>The Heavy Sleet Nexus emits high-speed, supercooled waves of greywash nanites to blast its target with freezing bursts that rapidly eat away at mechanized inorganics. Toggleable fire-modes allow some of this output to be projected in wide-pattern formations for increased area control.</div>",
+    "mount": "Heavy",
+    "type": "Nexus",
+    "sp": 0,
+    "effect": "<div>Instead of attacking normally, you may attack with this weapon as though it were either [Line 8] or [Range 8, Blast 1]. If you do so, you deal half damage, and the area becomes difficult terrain for the rest of the scene or until you disperse all areas as a quick action.</div>",
+    "barrage": true,
+    "skirmish": true,
+    "cost": 1,
+    "damage": [
+      {
+        "type": "Energy",
+        "val": "2d6+1"
+      }
+    ],
+    "range": [
+      {
+        "type": "Range",
+        "val": 8
+      }
+    ],
+    "actions": [
+      {
+        "name": "Disperse",
+        "activation": "Quick",
+        "detail": "<div>You disperse all areas of difficult terrain on the field created by your Heavy Sleet Nexus during this scene.</div>",
+        "pilot": false,
+        "synergy_locations": [],
+        "tech_attack": false,
+        "frequency": "Unlimited",
+        "init": "",
+        "trigger": ""
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_smart",
+        "val": null
+      }
+    ]
+  },
+  {
+    "id": "eb176916-3147-491e-959f-408b8e63c581",
+    "name": "Sacrosanction Chain",
+    "source": "IPS-N",
+    "license": "ATTILA",
+    "license_id": "9f649b86-7459-44f7-8a08-39a2e217891c",
+    "license_level": 1,
+    "description": "<div><em>\"Never let it be said that I am a ruler unwilling to lend an ear to even the least of you. You may air your grievances to me directly.\"</em></div>",
+    "mount": "Main",
+    "type": "Melee",
+    "sp": 0,
+    "effect": "<div>You may Overwatch with this weapon even if it is unloaded.</div>",
+    "barrage": true,
+    "skirmish": true,
+    "damage": [
+      {
+        "type": "Kinetic",
+        "val": "1d6+1"
+      }
+    ],
+    "range": [
+      {
+        "type": "Threat",
+        "val": 2
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_accurate",
+        "name": "ACCURATE",
+        "description": "Attacks made with this weapon receive +1 Accuracy."
+      },
+      {
+        "id": "tg_loading",
+        "name": "LOADING",
+        "description": "This weapon must be reloaded after each use. Mechs can reload with Stabilize and some systems."
+      }
+    ]
+  },
+  {
+    "id": "b466c6c9-132e-47e3-ae1c-5e62e3247d51",
+    "name": "70K Frostthrower",
+    "source": "HA",
+    "license": "FUJITA",
+    "license_id": "1f5bdba5-cc47-4175-b681-a2b2eac70237",
+    "license_level": 1,
+    "description": "<div>While older iterations of the \"Frostthrower\" utilized expensive and bulky canisters to contain the required liquid nitrogen ammunition, a refactor has provided it with the ability to fire sustained bursts of supercooled material over a large area. Material is provided via teleportation from a small, localized, stabilized blinkspace rupture that then feeds into the updated canisters. The Armory is currently in discussions on how best to market this to IPS-Northstar, who seek such a solution for their Leviathan Heavy Assault Cannon's own ammunition needs.</div>",
+    "mount": "Main",
+    "type": "Cannon",
+    "sp": 0,
+    "barrage": true,
+    "skirmish": true,
+    "on_attack": "<div>Targets in the area must pass an Engineering save or become Slowed until the end of their next turn.</div>",
+    "damage": [
+      {
+        "type": "Kinetic",
+        "val": "1d3"
+      }
+    ],
+    "range": [
+      {
+        "type": "Cone",
+        "val": 5
+      }
+    ]
+  }
+]

@@ -1,0 +1,12 @@
+[
+  {
+    "id": "tg_outnumbered",
+    "name": "OUTNUMBERED",
+    "description": "<div>This weapon or system confers a special listed effect as long as there are a greater number of hostile characters than allied characters (including yourself) within Range 5. Characters with the Elite template count as two characters. Characters with the Ultra template count as three characters. Drones do not count towards Outnumbered.</div>"
+  },
+  {
+    "id": "tg_battered",
+    "name": "BATTERED",
+    "description": "<div>This weapon or system confers a special listed effect as long as you have two or fewer Structure remaining.</div>"
+  }
+]

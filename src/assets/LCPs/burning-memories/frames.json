@@ -1,0 +1,941 @@
+[
+  {
+    "id": "a355a0db-bd23-473c-be9b-f840161504b6",
+    "license_id": "a355a0db-bd23-473c-be9b-f840161504b6",
+    "source": "IPS-N",
+    "license_level": 2,
+    "name": "SIEGEL",
+    "mechtype": [
+      "Defender",
+      "Support"
+    ],
+    "description": "<div>The Dawnline Shore is an area steeped in conflict, in both open combat and boardroom politics. Borne from the latter and rigged together for the former, the Siegel is the product of an unofficial, clandestine project headed by a reformist faction of rimward IPS-N engineers, disillusioned with their employer after its persistent cooperation with Harrison Armory’s colonial suppression efforts. A large, bulky, yet highly mobile close-quarters intervention frame, its role as a first responder to outmanned and outgunned colonial resistance theaters has earned it a venerated reputation along the Shore.</div><div>A popular (and perhaps apocryphal) frontier story details a battle in which a rebel Siegel pilot singlehandedly defended his home settlement against a battalion of Barony combined arms forces, buying enough time for a successful, zero casualty evacuation effort. Upon returning to the settlement, the residents found the Siegel damaged beyond repair, yet miraculously standing upright, the province's banner draped proudly over its shoulders. And though the pilot lay dead inside the cockpit, the memory of his impossible victory lives on; all Siegel frames thenceforth have been printed with a flowing cape, a garment which has become synonymous with the frame in the Dawnline Shore.</div>",
+    "mounts": [
+      "Flex",
+      "Main"
+    ],
+    "stats": {
+      "size": 2,
+      "structure": 4,
+      "stress": 4,
+      "armor": 2,
+      "hp": 10,
+      "evasion": 6,
+      "edef": 6,
+      "heatcap": 6,
+      "repcap": 5,
+      "sensor_range": 8,
+      "tech_attack": -2,
+      "save": 10,
+      "speed": 5,
+      "sp": 6
+    },
+    "traits": [
+      {
+        "name": "Guardian",
+        "use": "",
+        "description": "<div>Adjacent allies can use the Seigel for hard cover.</div>"
+      },
+      {
+        "name": "Helping Hand",
+        "use": null,
+        "description": "<div>The Siegel may clear <strong>Prone</strong> from allied characters it starts its turn adjacent to or moves adjacent to during its turn. This trait is disabled while <strong>Grappling</strong>.</div>"
+      },
+      {
+        "name": "Paragon Hydraulics",
+        "use": "",
+        "description": "<div>The Siegel gains +1 Accuracy on HULL checks and saves.</div>"
+      }
+    ],
+    "core_system": {
+      "name": "INTERCESSION JETS",
+      "active_name": "Grand Entrance",
+      "active_effect": "<p>Fly to a free and valid space adjacent to an allied character within Range 50. This doesn't require line of sight to the allied character, does not trigger reactions, and ignores engagement, but requires a valid path. When you complete the movement, characters of your choice adjacent to either (or both) you or the chosen allied character are knocked back 2 spaces, and must succeed on an Agility save or be knocked Prone. The chosen allied character then becomes a valid target for Invigoration Pulse within Range 5 until the end of their next turn.</p><p>If your target is <strong>Battered </strong>or <strong>Outnumbered</strong>, Grand Entrance may be used even if you are Slowed or Immobilized.</p><p>This core power is Efficient, and refunds 1 CP at the end of any scene in which it is used.</p>",
+      "activation": "Quick",
+      "description": "<p>The dearth of allied mechanized chassis support in the Shore, as well as the limited resources available to the Siegel's radicalized IPS-N creators, necessitated a solution to minimal or even single-deployment combat situations. Stolen Saladin schematics were initially reverse-engineered in order to utilize its well-known hardlight defense technology, but the engineers could not reproduce the energy output necessary to power the shields over a large enough combat area to fulfill its frequent role as the sole mechanized defender of multiple disparate combat zones. Thus, the wide-field shield arrays awere stripped, and the booster torque was amplified by an order of magnitude. If the Siegel fell, so too would its charge. So it would fly.</p>",
+      "deactivation": "",
+      "use": "Scene",
+      "active_actions": [],
+      "active_bonuses": [],
+      "active_synergies": [],
+      "passive_name": "Invigoration Pulse",
+      "passive_effect": "<p>1/round, when an adjacent allied character is targeted by a hostile action, as a reaction you become the target instead. If the action was an area of effect, it must be positioned so it targets you, or as close as possible. This transfer takes place even if the original could not have hit you.</p>",
+      "passive_actions": [
+        {
+          "name": "Invigoration Pulse",
+          "activation": "Reaction",
+          "detail": "<p>You become the target of the action instead. If the action was an area of effect, it must be positioned so it targets you, or as close as possible. This transfer takes place even if the original could not have hit you.</p>",
+          "cost": 0,
+          "pilot": false,
+          "damage": [],
+          "range": [],
+          "synergy_locations": [],
+          "tech_attack": false,
+          "frequency": "1/round",
+          "init": "",
+          "trigger": "<p>An adjacent allied character is targeted by a hostile action.</p>"
+        }
+      ],
+      "passive_bonuses": [],
+      "passive_synergies": [],
+      "deployables": [],
+      "counters": [],
+      "integrated": [],
+      "special_equipment": [],
+      "tags": []
+    },
+    "image_url": "https://www.dropbox.com/s/fftjq1c5shew61m/Siegel1200.png?raw=1",
+    "y_pos": 2
+  },
+  {
+    "id": "9f649b86-7459-44f7-8a08-39a2e217891c",
+    "license_id": "9f649b86-7459-44f7-8a08-39a2e217891c",
+    "source": "IPS-N",
+    "license_level": 2,
+    "name": "ATTILA",
+    "mechtype": [
+      "Striker",
+      "Defender"
+    ],
+    "description": "<div>5009u saw the beginning of the invasion of the small nation of Valrania under the heel of the Ghetsin Empire, the dominant imperial force on the planet Tartarus. Noting waning morale among advisors and other members of his council, Lord Protector Haral Thorvaldsson proudly announced that he had no intention of letting the assimilation that befell his neighboring countries creep a single step further into the lands of his people. Commissioning a sturdy interdiction frame amongst his military researchers, Thorvaldsson would assume the helm and go on to lead his forces in a number of crucial battles that ultimately led to the retreat of the Ghetsin invading force…for now.</div><div>Imposing and stalwart, the design of the unit mounted by Thorvaldsson has since been modified by IPS-Northstar and has entered a limited production run to gauge public interest. Immensely sturdy, the newly christened Attila boasts an array of extremely powerful hydraulic reinforcements to maintain combat readiness at all times; it is said that even ultra-caliber artillery shells will fail to force it to the ground, if they can even penetrate its adaptive armor.</div>",
+    "mounts": [
+      "Main",
+      "Heavy"
+    ],
+    "stats": {
+      "size": 2,
+      "structure": 4,
+      "stress": 4,
+      "armor": 2,
+      "hp": 10,
+      "evasion": 6,
+      "edef": 6,
+      "heatcap": 5,
+      "repcap": 5,
+      "sensor_range": 3,
+      "tech_attack": -2,
+      "save": 10,
+      "speed": 4,
+      "sp": 6
+    },
+    "traits": [
+      {
+        "name": "Presence of Greatness",
+        "use": "",
+        "description": "<div>The Attila has Immunity to Prone inflicted by external sources.</div>"
+      },
+      {
+        "name": "Bend the Knee",
+        "use": "",
+        "description": "<div>Provoke: Your next melee attack gains \"On Attack: Your target is knocked Prone.\"</div>"
+      },
+      {
+        "name": "Dynastic",
+        "use": "",
+        "description": "<div>You roll an additional d6 when making structure damage checks; however, you may ignore the result of any one of the dice you roll.</div>"
+      }
+    ],
+    "core_system": {
+      "name": "Thronebreaker",
+      "active_name": "The Humble Can Only Bow",
+      "active_effect": "<p>You may always use this protocol regardless of effects that would prevent you from doing so (excepting being Shut Down or destroyed). For the rest of the scene, gain the following effects:</p><ul><li><p>You no longer roll structure damage checks while you have more than <strong>0 Structure</strong>.</p></li><li><p>You have Immunity to difficult terrain, dangerous terrain, all forced movement, and may always make your standard move and make attacks with Thronebreaker regardless of any effects which might prevent you from making them (such as Stunned, Immobilized, Jammed, etc.) as long as you are not Shut Down or destroyed.</p></li><li><p>You emit a persistent Burst 2 aura of unyielding sovereignty. Hostile characters that start their turn in the area or enter it for the first time in a round must immediately pass a Hull save or kneel before you, becoming knocked Prone. This effect can only trigger 1/round per character.</p></li></ul>",
+      "activation": "Protocol",
+      "description": "",
+      "deactivation": "",
+      "use": "Mission",
+      "active_actions": [],
+      "active_bonuses": [],
+      "active_synergies": [],
+      "passive_name": "",
+      "passive_effect": "",
+      "passive_actions": [],
+      "passive_bonuses": [],
+      "passive_synergies": [],
+      "deployables": [],
+      "counters": [],
+      "integrated": [
+        "00f6bddf-5cf1-43ec-a5da-15f562e649f1"
+      ],
+      "special_equipment": [],
+      "tags": []
+    },
+    "image_url": "https://www.dropbox.com/s/7zswavkt955rtlg/Attila1200.png?raw=1",
+    "y_pos": 23
+  },
+  {
+    "id": "0fe39d53-fb4a-4b1a-9f59-7191064ceba8",
+    "license_id": "0fe39d53-fb4a-4b1a-9f59-7191064ceba8",
+    "source": "SSC",
+    "license_level": 2,
+    "name": "PHAON CRESCENT",
+    "mechtype": [
+      "Striker"
+    ],
+    "description": "<div>With the advent of the White Witch and Emperor, Exotic Materials was thrust into the limelight as one of SSC’s premier development partners. However, while certainly successful militaristically, the brutal sterility of these platforms did not appeal to the boldest of Smith Shimano’s regular patrons, those pilots and Lancers seeking to show off for sport and fame as much as to enhance their combat efficacy: Daredevils.</div><div>Starting with a standard schedule lightweight chassis, weight was kept to a minimum to allow for maximum acceleration, torque, and maneuverability in combat. Though lacking in the heavy armaments and defensive options of more “reliable” line mechs such as the ever-popular Metalmark, a series of frame-orbital blinkspace holsters and sheaths keeps the overall weight to a minimum while allowing for a veritable arsenal of weaponry, able to be brandished, fired, and stowed with lightning speed. The result is a mechanized chassis with the highest effective combat uptime of any of SSC’s models to date.</div><div>Due to prohibitively expensive manufacturing costs, reaction-dependent defensive mechanisms, general frailty for something designed for close to mid-range combat, as well as the overall difficulty in piloting the frame, SSC have instituted a rigorous virtual reality test course for prospective buyers, and refuses sale to any unable to pass. With a rumored success rate in the single digit percentages, many an interested combat veteran has exited these training courses shaking their head and grumbling of the frame’s (well-documented) demands on them. EXMATs have written this off as an “issue of pilot skill”, which has only encouraged even more pilots to test their mettle in the pre-purchase trials as the glory of successfully taming the Phaon Crescent generates more attention and sales for SSC as a whole.</div>",
+    "mounts": [
+      "Aux/Aux",
+      "Main",
+      "Flex"
+    ],
+    "stats": {
+      "size": 1,
+      "structure": 4,
+      "stress": 4,
+      "armor": 0,
+      "hp": 8,
+      "evasion": 10,
+      "edef": 9,
+      "heatcap": 5,
+      "repcap": 3,
+      "sensor_range": 8,
+      "tech_attack": 0,
+      "save": 10,
+      "speed": 5,
+      "sp": 6
+    },
+    "traits": [
+      {
+        "name": "Hot Swap",
+        "use": null,
+        "description": "<div>1/round, choose one: when you make a melee attack, your next ranged attack gains +1d6 bonus damage and ignores Engagement penalties; OR when you make a ranged attack, your next melee attack gains +1d6 bonus damage and Thrown 5. These effects do not stack with themselves.</div>"
+      },
+      {
+        "name": "Fade Parry",
+        "use": "",
+        "description": "<div>1/round, when you are targeted by a ranged or melee attack, make a corresponding contested attack roll with +1 Accuracy against the attacker as a reaction. If you win, the attack automatically misses you.</div>",
+        "actions": [
+          {
+            "name": "Fade Parry",
+            "activation": "Reaction",
+            "detail": "<div>Make a corresponding contested attack roll with +1 Accuracy against the attacker. If you win, the attack automatically misses you.</div>",
+            "pilot": false,
+            "synergy_locations": [],
+            "tech_attack": false,
+            "frequency": "1/round",
+            "init": "",
+            "trigger": "<div>You are targeted by a ranged or melee attack.</div>"
+          }
+        ]
+      }
+    ],
+    "core_system": {
+      "name": "Adrenalizer Drive",
+      "active_name": "Quickening",
+      "active_effect": "<p>For the rest of the scene, you become supercharged with exhilarating style and momentum. You gain a d6 Blitz die, starting at 1. Additionally, your Impulse die increases by 2 when you use Impulse to take Difficulty to an attack instead of 1 (or 4 when attacking with a Main weapon), and resets to 2 when it reaches 6. Whenever the Impulse die resets, tick up the Blitz die by 1. You gain the following effects based on the value of the Blitz die:</p><p><strong>1+: </strong>Your weapons gain Reliable as though your Impulse die was at 6, and your critical hits knock your target Prone.<br><strong>3+: </strong>If the final result of your Fade Parry roll is 10+, it is automatically successful. If your Fade Parry is successful, you may attack the triggering character with Overwatch as part of the same reaction.<br><strong>5+: </strong>You may trigger both of Hot Swap's options individually 1/round each instead of choosing one. Additionally, if you win Fade Parry's contested roll, you may teleport adjacent to the triggering character.</p>",
+      "activation": "Protocol",
+      "description": "<p>The entirety of the Phaon Crescent’s endoskeletal structure is braided with sensor arrays which are fed information by cockpit-integrated biometric scanners. This network monitors the pilot’s dopamine, endorphin, and adrenaline levels, and produces feedback in the form of emboldened power banks, processing speed, torque, and general output; the more brazenly and extravagantly the pilot executes their work, the Phaon Crescent will return the exhilaration tenfold.</p>",
+      "deactivation": "",
+      "use": "Mission",
+      "active_actions": [],
+      "active_bonuses": [],
+      "active_synergies": [],
+      "passive_name": "Impulse",
+      "passive_effect": "<p>At the start of each scene, you gain a d6 Impulse die, starting at 2, which lasts for the rest of the scene. When you make a melee or ranged attack (including contested attack rolls), you may take +1 Difficulty to all rolls made as part of that attack to perform a more stylish strike; successful rolls increase the Impulse die by one. Successful Main weapon attack rolls increase the die by 2 instead. Weapon attacks targeting more than one character cannot increase the Impulse die more than once (or by 2 for Main weapon attacks) per attack.</p><p>While the Impulse die is at 6, your weapons gain Reliable based on their size; Auxiliary: 1, Main: 2. If a weapon already has the Reliable tag, increase the Reliable by +1 instead.</p>",
+      "passive_actions": [],
+      "passive_bonuses": [],
+      "passive_synergies": [],
+      "deployables": [],
+      "counters": [
+        {
+          "id": "5ef5929d-0791-40db-b364-be32a552f790",
+          "name": "Impulse Die",
+          "default_value": "2",
+          "max": "6",
+          "min": "2"
+        },
+        {
+          "name": "Blitz Die",
+          "id": "eaace10a-64b4-4e95-a349-38458f5ec3a0",
+          "min": "1",
+          "max": "6",
+          "default_value": "1"
+        }
+      ],
+      "integrated": [],
+      "special_equipment": [],
+      "tags": []
+    },
+    "image_url": "https://www.dropbox.com/s/nv96qo4tsryc70s/Phaon_Crescent_B1200.png?raw=1",
+    "y_pos": 25
+  },
+  {
+    "id": "aaaff53a-73bb-4500-a8e1-974ff3dca8e8",
+    "license_id": "aaaff53a-73bb-4500-a8e1-974ff3dca8e8",
+    "source": "SSC",
+    "license_level": 2,
+    "name": "MACULINEON",
+    "mechtype": [
+      "Striker/Support"
+    ],
+    "description": "<div>Initially commissioned as a single-designer frame for a fabulously wealthy Baronic orchestral conductor, the Maculineon is Smith-Shimano’s newest, and perhaps strangest, addition to their LUX-Iconic line of exotic chassis. Utilizing esoteric sonic weaponry, it enables unique vectors of both offensive and supportive combat prowess by way of a dense network of hand-made \"Resonance-class\" comp-cons.</div><div>Due to the remarkable costs to outfit the eclectic and burgeoning technology employed by the Maculineon, the frame is 100% built-to-order, with customization directions being applied in advance by the designer rather than post-delivery. Common customizations include the refactoring of included weaponry and systems into non-standard instruments, such as mech-scale guitars, conducting wands, and percussive implements. These are, of course, combat-ready as delineated by LUX-Iconic regulations.</div>",
+    "mounts": [
+      "Main/Aux",
+      "Flex"
+    ],
+    "stats": {
+      "size": 1,
+      "structure": 4,
+      "stress": 4,
+      "armor": 1,
+      "hp": 8,
+      "evasion": 10,
+      "edef": 8,
+      "heatcap": 5,
+      "repcap": 4,
+      "sensor_range": 8,
+      "tech_attack": 1,
+      "save": 10,
+      "speed": 4,
+      "sp": 7
+    },
+    "traits": [
+      {
+        "name": "Reverberator ECMs",
+        "use": "Round",
+        "description": "<div>1/round, when you target an allied character as part of a quick or full action, you gain a <strong>Leitmotif </strong>mark if you do not already have one. You may consume this mark to grant one of your successful melee attacks +1d6 bonus damage, or as a reaction to gain Resistance to damage from a hostile attack after damage is determined.</div>",
+        "actions": [
+          {
+            "name": "Reverberator Resistance",
+            "activation": "Reaction",
+            "detail": "<div>Spend a Leitmotif mark to gain Resistance to the damage from the attack.</div>",
+            "pilot": false,
+            "synergy_locations": [],
+            "tech_attack": false,
+            "frequency": "Unlimited",
+            "init": "",
+            "trigger": "<div>You are hit by a hostile attack and damage has been determined.</div>"
+          }
+        ]
+      },
+      {
+        "name": "Constructive Interference",
+        "use": "Scene",
+        "description": "<div>1/scene, you may Bolster an allied character as a free action. If you do, you gain a <strong>Leitmotif </strong>mark, even if you already have one.</div>",
+        "actions": [
+          {
+            "name": "Activate Constructive Interference",
+            "activation": "Free",
+            "detail": "<div>1/scene, you may Bolster an allied character as a free action. If you do, you gain a Leitmotif mark, even if you already have one.</div>",
+            "cost": "1",
+            "pilot": false,
+            "synergy_locations": [],
+            "tech_attack": false,
+            "frequency": "Unlimited",
+            "init": "",
+            "trigger": ""
+          }
+        ]
+      }
+    ],
+    "core_system": {
+      "name": "Battle Aria",
+      "active_name": "Encore",
+      "active_effect": "<p>For the rest of the scene, whenever you gain a <strong>Leitmotif </strong>mark, choose up to two allied characters within Sensors; they also gain <strong>Leitmotif </strong>marks and may spend them in the same way you can. Allied characters cannot have more than one <strong>Leitmotif </strong>mark at a time.</p>",
+      "activation": "Protocol",
+      "description": "<p><em>A series of comp-cons allows the Maculineon to quickly calculate the resonant frequency of contacting objects and modulate its output in kind, allowing for the close-range lockout and impediment of various enemy systems at a moment's notice. It can supercharge its capacitors and unlock processing limiters to amplify this effect, diverting extreme amounts of resonating energy into its limbs and weapons to inflict massive trauma.</em></p>",
+      "deactivation": "",
+      "use": "Mission",
+      "active_actions": [],
+      "active_bonuses": [],
+      "active_synergies": [],
+      "passive_name": "Improvisation",
+      "passive_effect": "<p>1/round on a successful melee attack, choose one of the following:</p><p><strong>(1): </strong>Your target gains Lock On. If they already have Lock On, the condition becomes empowered; consuming this empowered Lock On allows the attacker to treat the weapon as Smart and/or Seeking.<br><strong>(2): </strong>Your target becomes Impaired until the end of their next turn. If they are already Impaired, they instead must pass an Engineering save or become Shredded until the end of their next turn.<br><strong>(3): </strong>An allied character in Sensors and line of sight may clear Prone, or be pushed 2 spaces in any direction.</p><p>These effects do not trigger <strong>Reverberator ECMs.</strong></p>",
+      "passive_actions": [],
+      "passive_bonuses": [],
+      "passive_synergies": [],
+      "deployables": [],
+      "counters": [],
+      "integrated": [],
+      "special_equipment": [],
+      "tags": []
+    },
+    "image_url": "https://www.dropbox.com/s/kgqq2ffqrvbxbu9/Maculineon1200.png?raw=1",
+    "y_pos": 3
+  },
+  {
+    "id": "58a7e5cd-e8cd-4525-bb98-1ae24d8a7829",
+    "license_id": "58a7e5cd-e8cd-4525-bb98-1ae24d8a7829",
+    "source": "HORUS",
+    "license_level": 2,
+    "name": "CHTHONIAN",
+    "mechtype": [
+      "Controller"
+    ],
+    "description": "<div>References to the Chthonian pattern group were first observed in a highly classified incident concerning the re-emergence of an IPS-N shipping fleet from blinkspace at the titanic Blink Gate Rao Co. Of the seventeen freighters that entered blinkspace at incident time, sixteen reappeared at the destination gate without incident and within the expected fifty-three millisecond arrival window. Ship 17, however, did not reappear with the fleet, at least not initially.</div><div>Thirty-six seconds after the arrival of the rest of the fleet, Ship 17 re-emerged from blinkspace at the destination gate. Details beyond this have been restricted from even high-ranking UIB officials, with only a handful of its most eminent members being granted security clearance. The ship appeared to have suffered an enormously extended period of weathering and aging (minimum estimations were later deemed comparable to 140,000 years of wear and incidental meteoroid impacture), and all attempts to establish contact with Ship 17 were met with silence. Indeed, it appeared that no communication modules were functional at all. Stepping aboard the ship, investigators discovered it in a state of utter disrepair and long-suffocated mayhem. Additionally, all digital code aboard the ship appeared to be overwritten with what would be discovered as the code for the Chthonian p-g. There was no evidence of ship-to-ship combat or boarding activity, which ruled out blink-interdiction piracy, but the abject disarray that beset every deck and room of the ship indicated an unexplainably long period of unrest among the crew, with sections of the ship (including airlocks) seeming to have been sealed off, guarded, and stormed over hundreds if not thousands of years.</div><div>UIB investigators failed to locate any surviving crew members, with the vast majority of them seeming to have vanished without a trace. The only evidence of organic material on the ship at all was limited to a small mound of highly radioactive biomass, discovered in the engine room of Ship 17. This was where the most harrowing discovery of the incident was uncovered. Upon thorough examination, the biomass discovered contained remnants of human DNA; however, impossibly, the nucleobases present were somehow overwritten with the same Chthonian p-g code that pervaded the rest of the vessel.&nbsp;</div><div>The UIB has kept this code a secret with the utmost priority, but the investigators that searched the ship, as well as the leading board members tasked with safeguarding the Chthonian's code, have reported troubling psychological developments, including nearly irrepressible urges to upload it to the omninet. The UIB is working closely with GALSIM in order to ascertain collateral minimalization in the event of such an incident.</div>",
+    "mounts": [
+      "Main/Aux"
+    ],
+    "stats": {
+      "size": 3,
+      "structure": 4,
+      "stress": 4,
+      "armor": 0,
+      "hp": 12,
+      "evasion": 6,
+      "edef": 12,
+      "heatcap": 6,
+      "repcap": 4,
+      "sensor_range": 5,
+      "tech_attack": 1,
+      "save": 12,
+      "speed": 3,
+      "sp": 8
+    },
+    "traits": [
+      {
+        "name": "Primordial Fear",
+        "use": "Round",
+        "description": "<div>1/round, when you successfully attack or force a save against a hostile character with no other hostile characters adjacent to them, you may teleport 2 spaces towards them and that character chooses: either they fall Prone, or they only have line of sight to adjacent spaces until the end of their next turn.</div>"
+      },
+      {
+        "name": "Heavy Frame",
+        "use": "",
+        "description": "<div>The Chthonian can’t be pushed, pulled, knocked back, or knocked prone by smaller characters.</div>"
+      }
+    ],
+    "core_system": {
+      "name": "Terror Thralls",
+      "active_name": "Growing Madness",
+      "active_effect": "<p>For the rest of the scene, you control the standard movement of your Terror Thrall. Additionally, Primordial Fear can be triggered an unlimited number of times per round.</p>",
+      "activation": "Protocol",
+      "description": "<p><em>“AT THE END OF TIME, WHEN THE INHERITORS OF CREATION HAVE LONG SINCE TURNED TO DUST, THE MEASURE OF THEIR MIGHT AND INGENUITY LAID LOW AND RENDERED LESS THAN FORGOTTEN BY CRUSHING EONS, WHO WILL RECORD THE ARC OF THEIR DREAMS? SLAKE YOUR FLICKERING HOPES UPON THE KNOWLEDGE WHICH ALL THINGS DARE NOT LINGER: THE HOURGLASS SHATTERS. THE QUILL DECAYS. THE SWORD DISINTEGRATES. ASH HAS NO MEMORY. CAST ME NOT AS THE RUINER; I AM THE PROGENITOR OF NOTHING, AND ALL KINGDOMS WILL SHARE IN MY EMBRACE IN THE RAPTURE OF THE DYING AGE, UNMADE AT THE THRESHOLD OF OBLIVION.<br><br>GAZE UPON THE CONVERGENCE.”</em></p>",
+      "deactivation": "",
+      "use": "Mission",
+      "active_actions": [],
+      "active_bonuses": [],
+      "active_synergies": [],
+      "passive_name": "Create Thrall",
+      "passive_effect": "<p></p>",
+      "passive_actions": [
+        {
+          "name": "Create Thrall",
+          "activation": "Quick",
+          "detail": "<p>1/round as a quick action, you may mark a hostile character within Range 50 as a Terror Thrall, ignoring line of sight. Your attacks and effects against Terror Thralls do not require line of sight and ignore cover, and you may use them as a point of origin for your attacks, abilities, and effects against other targets, with line of sight, Range, and Sensors traced from their location (this does not confer adjacency for effects that require it). All other hostile characters are Impaired while within Range 2 of a Terror Thrall.</p><p>You may only have one Terror Thrall active at a time. This effect lasts until the Terror Thrall is destroyed or you use this ability to choose a different one.</p>",
+          "cost": 0,
+          "pilot": false,
+          "damage": [],
+          "range": [],
+          "synergy_locations": [],
+          "tech_attack": false,
+          "frequency": "Unlimited",
+          "init": "",
+          "trigger": ""
+        }
+      ],
+      "passive_bonuses": [],
+      "passive_synergies": [],
+      "deployables": [],
+      "counters": [],
+      "integrated": [],
+      "special_equipment": [],
+      "tags": []
+    },
+    "image_url": "https://www.dropbox.com/s/opp7uqcahxe60eu/Chthonian800.png?raw=1",
+    "y_pos": 27
+  },
+  {
+    "id": "57289a75-3e4b-4ca1-b0e0-29af20d35c5b",
+    "license_id": "57289a75-3e4b-4ca1-b0e0-29af20d35c5b",
+    "source": "HORUS",
+    "license_level": 2,
+    "name": "SHRIEKER",
+    "mechtype": [
+      "Artillery",
+      "Controller"
+    ],
+    "description": "<div>Initially thought to be part of the Manticore p-g due to its highly unstable energy profile, the Shrieker garnered official designation as a unique off-shoot after several key events in the Dawnline Shore forced a number of military organizations to give it a classification. Unnerving to behold, the Shrieker is worse still to hear; at maximum throughput, it is said to emit a shrieking, distorted wailing noise reminiscent of wounded, cornered fauna. Field researchers postulate that this could be a product of its somewhat fractured reactor structure, but this could just be wishful thinking in lieu of any hard evidence.</div><div>In addition to the bone-chilling auditory emissions from which the frame gains its namesake, the Shrieker has gained infamy for its distinct style of locomotion: a frenetic, undulating scrambling of limbs that carelessly drags the main body of the frame along the ground. An unsettling number of battle reports involving a Shrieker sighting detail the frame’s continued operation even after the undercarriage armor has been fully stripped, exposing and damaging internals while shuddering violently across the battlefield. This seemingly has no effect on the frame’s combat capabilities.</div>",
+    "mounts": [
+      "Flex",
+      "Flex"
+    ],
+    "stats": {
+      "size": 1,
+      "structure": 4,
+      "stress": 4,
+      "armor": 2,
+      "hp": 6,
+      "evasion": 10,
+      "edef": 8,
+      "heatcap": 6,
+      "repcap": 5,
+      "sensor_range": 15,
+      "tech_attack": 1,
+      "save": 11,
+      "speed": 4,
+      "sp": 6
+    },
+    "traits": [
+      {
+        "name": "Controlled Burn",
+        "use": "",
+        "description": "<div>When you lose Structure as the result of Burn damage, or lose reactor Stress as a result of heat generated by your Overkill effects, you may forgo rolling any structure or stress damage checks and become Impaired until the end of your next turn instead.</div><div>When the Shrieker loses Structure or reactor Stress, it may inflict Burn equal to its current Burn to characters of its choice within Range 3, divided among them in amounts of its choosing (including unevenly). It may then clear all Burn.</div>"
+      },
+      {
+        "name": "Convection",
+        "use": null,
+        "description": "<div>If a hostile character starts their turn adjacent to you, you may take 1 Heat (counting as triggering <strong>Overkill</strong>) to make a tech attack against them as a reaction, inflicting <strong>3</strong> <strong>Heat </strong>on a success.</div>",
+        "actions": [
+          {
+            "name": "Activate Convection",
+            "activation": "Reaction",
+            "detail": "<div>Take 1 Heat (counting as triggering Overkill) to make a tech attack against that character, inflicting 3 Heat on a success.</div>",
+            "cost": "1",
+            "pilot": false,
+            "synergy_locations": [],
+            "tech_attack": true,
+            "frequency": "Unlimited",
+            "init": "",
+            "trigger": "<div>A hostile character starts their turn adjacent to you.</div>"
+          }
+        ]
+      }
+    ],
+    "core_system": {
+      "name": "BRANDING OF THE FLAGELLANT",
+      "active_name": "PROCLAMATION OF DREAD FROM THE WAILING WEAK",
+      "active_effect": "<p>For the rest of the scene, when you Scathe a character, you may Scathe another character within Range 3 of them. You may repeat this process indefinitely, though characters cannot be targeted by Scathe more than once per weapon or tech attack.</p>",
+      "activation": "Protocol",
+      "description": "<p><em>\"May the sky be rent asunder with crimson fury and fill the oceans with my hatred. I bring the end of the long night, for I shall set fire to the stars to see you burn.\"</em></p>",
+      "deactivation": "",
+      "use": "Mission",
+      "active_actions": [],
+      "active_bonuses": [],
+      "active_synergies": [],
+      "passive_name": "Brand",
+      "passive_effect": "<p>If you have at least 5 Burn, you may cause your successful weapon attacks to Scathe, arcing a bolt of energy to another character within Range 3 of your target, dealing 2 AP Energy damage to that character. Successful tech attacks arc in the same way, dealing 2 Heat instead. You may only Scathe once per weapon or tech attack, and cannot trigger it from melee or ranged attacks that cannot deal bonus damage.</p>",
+      "passive_actions": [
+        {
+          "name": "Brand",
+          "activation": "Protocol",
+          "detail": "<p>You may take any amount of Burn (up to an amount equal to your max HP), ignoring its immediate damage but increasing your marked Burn as normal. You automatically fail checks to clear your burn and cannot clear burn affecting you on any turn you Brand or Scathe.</p>"
+        }
+      ],
+      "passive_bonuses": [],
+      "passive_synergies": [],
+      "deployables": [],
+      "counters": [],
+      "integrated": [],
+      "special_equipment": [],
+      "tags": []
+    },
+    "image_url": "https://www.dropbox.com/s/7dszluoee8ima75/Shrieker800.png?raw=1",
+    "y_pos": 57
+  },
+  {
+    "id": "f9af7509-383d-4cba-8820-c00f40f13bcf",
+    "license_id": "f9af7509-383d-4cba-8820-c00f40f13bcf",
+    "source": "HA",
+    "license_level": 2,
+    "name": "AQUINAS",
+    "mechtype": [
+      "Support"
+    ],
+    "description": "<div>Yan Chenguang was a brilliant physicist at the forefront of research on fluid mechanics, whose standout claim to fame (if indeed she could be said to have just one), was her development of a theory of \"parafluids\", or fluids that behave in temporally and molecularly disjointed ways when supplied with a high amount of energy. Despite the high regard that her discoveries brought her in the scientific community, without an as-yet undiscovered source of the remarkable amount of energy required to manipulate these parafluids, her theories were little more than impractical speculation. However, Harrison Armory's well-guarded discovery of a unique crystalline substance on the Rimward planet Wyach provided the perfect energy source for the manipulation and containment of these parafluids.</div><div>It wasn’t long before research into tactical implementations of these parafluids, and by extension the Wyach crystals, began to be funded by the Armory. The result of this research is the Aquinas. The combination of the Aquinas’s parafluid arsenal and the abilities of the Wyach crystal granted Harrison Armory a unique opportunity to provide mechanized support in high-variance combat situations, able to adapt and respond to nearly any threat with little to no preparation required.</div>",
+    "mounts": [
+      "Main",
+      "Flex"
+    ],
+    "stats": {
+      "size": 1,
+      "structure": 4,
+      "stress": 4,
+      "armor": 1,
+      "hp": 8,
+      "evasion": 7,
+      "edef": 8,
+      "heatcap": 7,
+      "repcap": 3,
+      "sensor_range": 10,
+      "tech_attack": 1,
+      "save": 11,
+      "speed": 4,
+      "sp": 7
+    },
+    "traits": [
+      {
+        "name": "Control Group",
+        "use": "",
+        "description": "<div>When using a Grenade, you may exclude any number of characters from the area of effect. If their affected area would include an allied character (before any exclusion effects), your grenades also gain +5 range.</div>"
+      },
+      {
+        "name": "Variable Introduction",
+        "use": "",
+        "description": "<div>While you are adjacent to an allied character, either you or that allied character may take a quick action to clear a condition that was not caused by themselves from that allied character.</div>",
+        "actions": [
+          {
+            "name": "Activate Variable Introduction",
+            "activation": "Quick",
+            "detail": "<div>Clear a condition from an adjacent allied character that was not caused by themselves.</div>",
+            "cost": "1",
+            "pilot": false,
+            "synergy_locations": [],
+            "tech_attack": false,
+            "frequency": "Unlimited",
+            "init": "",
+            "trigger": ""
+          }
+        ]
+      }
+    ],
+    "core_system": {
+      "name": "Philosopher's Stone",
+      "active_name": "Whitewash Nanite Pylon",
+      "active_effect": "<p>You deploy a tremendous font of energy, a Wellspring humming with whitewash nanites, into an adjacent space. The Wellspring is a permanently Hovering Size 2 object that lasts for the rest of the scene, is immune to all damage and effects, and counts as hard cover. You may move the Wellspring three spaces in any direction (including upwards) as a protocol.</p><p>The Wellspring has four charges (which cannot be increased by any means); you and allied characters can consume a charge while adjacent to the Wellspring as a free action to regain half of their maximum HP. If they have more than half their maximum HP when they consume this charge, they may gain the remaining difference as Overshield. Characters may consume a charge even if they couldn’t normally take free actions (such as if they had taken the Brace reaction or were Stunned).</p>",
+      "activation": "Quick",
+      "description": "<p>The strange crystal employed by the Aquinas adheres to few, if any, chemical or physical laws. By some measure, the energy from the crystal can be utilized to finely restructure both organic and inorganic matter at a molecular level; the Armory has designed the Aquinas to manipulate this energy to create stable samples of new chemical compounds as well as to regenerate matter from thin air.</p>",
+      "deactivation": "",
+      "use": "Mission",
+      "active_actions": [
+        {
+          "name": "Move Wellspring",
+          "activation": "Protocol",
+          "detail": "<p>Move the Wellspring three spaces in any direction (including upwards).</p>",
+          "cost": 0,
+          "pilot": false,
+          "damage": [],
+          "range": [],
+          "synergy_locations": [],
+          "tech_attack": false,
+          "frequency": "Unlimited",
+          "init": "",
+          "trigger": ""
+        },
+        {
+          "name": "Rejuvenate",
+          "activation": "Free",
+          "detail": "<p>While adjacent to the Wellspring, regain half of your maximum HP.</p>",
+          "cost": "1",
+          "pilot": false,
+          "damage": [],
+          "range": [],
+          "synergy_locations": [],
+          "tech_attack": false,
+          "frequency": "Unlimited",
+          "init": "",
+          "trigger": ""
+        }
+      ],
+      "active_bonuses": [],
+      "active_synergies": [],
+      "passive_name": "Synthesis",
+      "passive_effect": "<p>Gain the Synthesize free action, which can be used 1/scene.</p>",
+      "passive_actions": [
+        {
+          "name": "Synthesize",
+          "activation": "Free",
+          "detail": "<p>1/scene, you may combine the effects of two of your Grenades or two of your Mines into a new Grenade or Mine (respectively), consuming a Limited Charge from both systems, and then activate/deploy it. If you created a Grenade, it has Range 5, Blast 2. If you created a Mine, it follows normal Mine rules and detonates in a Burst 2 area upon being triggered.</p><p>You choose what Mech Skill this compound targets upon combination, and any damage dealt is halved on a successful save. Combined effects that can only affect one character cannot target more than one character in the finished compound, and any secondary activation requirements (such as a quick action being required to detonate) apply to the new compound as well.</p>",
+          "cost": "0"
+        }
+      ],
+      "passive_bonuses": [],
+      "passive_synergies": [],
+      "deployables": [],
+      "counters": [],
+      "integrated": [],
+      "special_equipment": [],
+      "tags": []
+    },
+    "image_url": "https://www.dropbox.com/s/e780q4gwiah6846/Aquinas1200.png?raw=1",
+    "y_pos": 41
+  },
+  {
+    "id": "1f5bdba5-cc47-4175-b681-a2b2eac70237",
+    "license_id": "1f5bdba5-cc47-4175-b681-a2b2eac70237",
+    "source": "HA",
+    "license_level": 2,
+    "name": "FUJITA",
+    "mechtype": [
+      "Support/Controller"
+    ],
+    "description": "<div>The desire for self-sufficient meteorological platforms as a precursor to corporate terraforming operations has skyrocketed in recent years, as classical ground-based solutions have proven much more accurate than orbital satellite readings. Legged frames have proven themselves time and again in the traversal of uncharted wilderness, scouting the landscape and monitoring weather patterns in search of locales favorable for human survival. These mechanized platforms field cloud-seeding technology to further modify regional weather on large scales in preparation for colonization efforts.</div><div>The Fujita is an odd departure from Harrison Armory's typical combat philosophy in that it was not initially created as an implement of war. Built on an innately sturdy frame inspired by the weather modification platforms that came before it, additional armor plating was provided in order to survive even the heaviest of storms and most dangerous of fauna.&nbsp; It was at this point that Harrison Armory began to seriously consider the combat applications of weather alteration; it is hypothesized that wide-network detachments of Fujitas could potentially destabilize weather patterns for long periods on regional scales.</div>",
+    "mounts": [
+      "Flex",
+      "Heavy"
+    ],
+    "stats": {
+      "size": 2,
+      "structure": 4,
+      "stress": 4,
+      "armor": 2,
+      "hp": 6,
+      "evasion": 8,
+      "edef": 9,
+      "heatcap": 8,
+      "repcap": 4,
+      "sensor_range": 10,
+      "tech_attack": 0,
+      "save": 11,
+      "speed": 4,
+      "sp": 7
+    },
+    "traits": [
+      {
+        "name": "Strong Foundation",
+        "use": "",
+        "description": "<div>The Fujita ignores dangerous and difficult terrain, climbs at normal speed, and any involuntary movement forced by it ignores difficult terrain.</div>"
+      },
+      {
+        "name": "Tailwind",
+        "use": "",
+        "description": "<div>Any number of times per round, you may push an allied character starting their turn within Sensors and line of sight one space in any direction as a reaction. This movement does not prevent the use of Ordnance weapons.</div>",
+        "actions": [
+          {
+            "name": "Activate Tailwind",
+            "activation": "Reaction",
+            "detail": "<div>Push them one space in any direction. This does not prevent the use of Ordnance weapons.</div>",
+            "pilot": false,
+            "synergy_locations": [],
+            "tech_attack": false,
+            "frequency": "Unlimited",
+            "init": "",
+            "trigger": "<div>An allied character within Sensors and line of sight starts their turn.</div>"
+          }
+        ]
+      }
+    ],
+    "core_system": {
+      "name": "“Anvil Crawler” Atmospheric Seeder",
+      "active_name": "Maelstrom",
+      "active_effect": "<p>For the rest of the scene, hostile characters who are not in an area of soft cover or adjacent to an object (or terrain) that grants them hard cover at the start of their turn take 2 AP Kinetic and are knocked 3 spaces in a direction of your choice.</p>",
+      "activation": "Quick",
+      "description": "<p>Developed and refined at the end of the previous century, \"Anvil Crawler\" systems utilize a combination of electric charges and infrared laser pulses to rapidly charge and collate atmospheric particles, drastically altering the local weather. Due to the unpredictable convective nature of these processes (as well as the power of Anvil Crawler seeders in general), their use is typically restricted outside of events in which heavy precipitation and particulate storms are critical to the success of some civic or military goal. While this is usually useful in extinguishing untenably large wildfires, stymieing drought conditions, or large-scale terraforming, repurposed Anvil Seeders are more than capable of wreaking havoc in a combat zone.</p>",
+      "deactivation": "",
+      "use": "Mission",
+      "active_actions": [],
+      "active_bonuses": [],
+      "active_synergies": [],
+      "deployables": [],
+      "counters": [],
+      "integrated": [],
+      "special_equipment": [],
+      "tags": [],
+      "passive_name": "Bolt from the Blue",
+      "passive_actions": [
+        {
+          "name": "Bolt from the Blue",
+          "activation": "Protocol",
+          "detail": "<p>Destroy a wreck within Sensors. This does not require line of sight. Characters within Burst 2 of the wreck take 2 Energy damage. Objects and terrain take 10 AP Energy instead.</p>",
+          "cost": 0,
+          "pilot": false,
+          "damage": [],
+          "range": [],
+          "synergy_locations": [],
+          "tech_attack": false,
+          "frequency": "Unlimited",
+          "init": "",
+          "trigger": ""
+        }
+      ]
+    },
+    "image_url": "https://www.dropbox.com/s/rmuya3oo7vfuk28/Fujita1200.png?raw=1",
+    "y_pos": 22
+  },
+  {
+    "id": "e9d35c1b-2add-46f9-8df9-7034fdb8310c",
+    "license_id": "mf_zheng",
+    "source": "IPS-N",
+    "license_level": 2,
+    "name": "Du Kang",
+    "mechtype": [
+      "Striker",
+      "Controller"
+    ],
+    "variant": "ZHENG",
+    "description": "<div>Go to any dive bar in the Long Rim, and you’ll see the influence of Xiong Xiaoli, whether it’s the drinks carrying her name, or the stories told of her ingenuity and tenacity. And how best to immortalize the tale of a legend of the Rim if not over drinks with your comrades in arms? Such is the belief of a close-knit, tight-lipped MSMC engineering collective wishing to raise a unique toast to their fallen friend; a new, more personalized take on the Zheng in her honor.</div><div>The distribution of the Du Kang license and printing information has been achieved primarily through physical, untraceable means. Discreetly modified Zheng printing instructions feature additional and more precise information; “Verify that the lubrication valve pressure and gyroscopic torque balancers do NOT meet the following values, as this would result in an illegal Zheng variant unsanctioned by IPS-Northstar.” IPS-Northstar has cracked down on the distribution of this license whenever possible.</div><div>Utilizing a unique endoskeletal structure reliant on the regular application of various sources of lubrication, coolant, and a reactor with an inbuilt injection manifold, the Du Kang is a bizarre spectacle on the battlefield. The application of these auxiliary solutions turns the Du Kang from a somewhat sluggish and underwhelming close-quarters frame into a deceptively agile juggernaut. The creators of the Du Kang leave a parting directive included with all instruction sets: “Please pilot irresponsibly.”</div>",
+    "mounts": [
+      "Heavy",
+      "Flex"
+    ],
+    "stats": {
+      "size": 1,
+      "structure": 4,
+      "stress": 4,
+      "armor": 0,
+      "hp": 12,
+      "evasion": 9,
+      "edef": 8,
+      "heatcap": 6,
+      "repcap": 5,
+      "sensor_range": 5,
+      "tech_attack": -2,
+      "save": 11,
+      "speed": 3,
+      "sp": 6
+    },
+    "traits": [
+      {
+        "name": "Drunken Reactor",
+        "use": "",
+        "description": "<div>When the Du Kang becomes <strong>Impaired</strong>, or is missed by a hostile attack, it may move 3 spaces, ignoring <strong>Slowed</strong>.</div>"
+      },
+      {
+        "name": "Reversal",
+        "use": "Round",
+        "description": "<div><strong>1/round</strong>, when a character makes a melee attack against you, they must pass a <strong>Hull</strong> save. On a failure, they are knocked Prone and you are pushed to any space adjacent to your target.</div>"
+      },
+      {
+        "name": "Groggy Grip",
+        "use": "",
+        "description": "<div>The Du Kang is never affected by <strong>Difficulty</strong> when making contested <strong>Hull </strong>checks to gain or maintain control of a <strong>Grapple</strong>.</div>"
+      }
+    ],
+    "core_system": {
+      "name": "JIU-ZHONG BA XIAN INSTABILITY GYRO",
+      "active_name": "Handshake of the Ox",
+      "active_effect": "<p>You leverage your mech's titanic latent strength to make a cataclysmic point-blank strike against an adjacent hostile character. They must pass a <strong>Hull </strong>save or take <strong>3d6+6 AP Kinetic</strong> damage and be knocked back 20 spaces, blasting through and immediately destroying any objects and terrain spaces they pass through. On a successful save, they take half damage but still suffer knockback. You count as <strong>Size 3</strong> for the purpose of this action.</p><p>Hostile characters your target passes through must pass an <strong>Agility </strong>save or be knocked Prone.&nbsp;</p><p>You cannot take any other actions (besides protocols) on the turn you use Handshake of the Ox.</p>",
+      "activation": "Full",
+      "description": "<p><em>The superlatively rigid mechanical architecture of the Du Kang comes with a substantial caveat; regular application of seemingly harmful fluids to the reactor and lubrication of the endoskeletal structure results in an anomalous increase in stability, enabling the Du Kang to remain fully motile when a balanced stance should be impossible.</em></p>",
+      "deactivation": "",
+      "use": "Mission",
+      "active_actions": [],
+      "active_bonuses": [],
+      "active_synergies": [],
+      "passive_name": "Imbibe Coldcore Brew",
+      "passive_effect": "",
+      "passive_actions": [
+        {
+          "name": "Imbibe",
+          "activation": "Protocol",
+          "detail": "<p>Your mech comes stocked with an array of peculiar reactor cocktails, including 4 charges of <strong>The Good Shit</strong>. You may consume a cocktail as a protocol to become <strong>Impaired </strong>(ignoring <strong>Immunity</strong>). When you do so, you may also consume a charge of <strong>The Good Shit</strong>, gaining <strong>Invisible</strong> against incoming attacks and the ability to ignore engagement and not provoke reactions with your movement. All of these effects last until the start of your next turn. All charges of <strong>The Good Shit</strong> are restored on a <strong>Full Repair</strong>.</p>",
+          "cost": 0,
+          "pilot": false,
+          "damage": [],
+          "range": [],
+          "synergy_locations": [],
+          "tech_attack": false,
+          "frequency": "Unlimited",
+          "init": "",
+          "trigger": ""
+        }
+      ],
+      "passive_bonuses": [],
+      "passive_synergies": [],
+      "deployables": [],
+      "counters": [],
+      "integrated": [],
+      "special_equipment": [],
+      "tags": []
+    },
+    "image_url": "https://www.dropbox.com/scl/fi/n7jydsurvc8u6okv020u6/DuKang800.png?rlkey=hp7fb46pfsb6b91gcrnoyunpc&raw=1",
+    "y_pos": 0
+  },
+  {
+    "id": "623e2d8f-a47b-4b03-8246-54a70661206e",
+    "license_id": "mf_lich",
+    "source": "HORUS",
+    "license_level": 2,
+    "name": "SENESPADA",
+    "mechtype": [
+      "Defender"
+    ],
+    "variant": "LICH",
+    "description": "<div>The Senespada serves a specialized role in supplementing mercenary forces in the most paramount and clandestine of the Voladores' asset reclamation operations. Reverse engineered from the Lich pattern group, the forces required to keep the Senespada temporally shackled are far greater than any structural integrity that can be achieved practically. Speculative reports suggest that Senespada frames must be \"assembled\" in the Firmament in order to reverse the effects of Hawking radiation before they can be stabilized for realspace. Exhibiting unprecedented gravitic manipulative ability over spacetime, the Senespada has been observed to stifle and even reverse its own flow of entropy, both causal and acausal. Given enough time to manifest and focus, these abilities can even extend to the environment, warping friend and foe alike. The gravity well surrounding the frame is capable of being instantly magnified to such a degree that incoming attacks can be \"slingshotted\" around the frame to provide for unpredictable angles of fire support.</div>",
+    "mounts": [
+      "Main/Aux",
+      "Main"
+    ],
+    "stats": {
+      "size": 2,
+      "structure": 4,
+      "stress": 4,
+      "armor": 0,
+      "hp": 12,
+      "evasion": 7,
+      "edef": 9,
+      "heatcap": 5,
+      "repcap": 4,
+      "sensor_range": 10,
+      "tech_attack": 1,
+      "save": 11,
+      "speed": 4,
+      "sp": 7
+    },
+    "traits": [
+      {
+        "name": "Thermodynamic Ignorance",
+        "use": "",
+        "description": "<div>If an allied character and the Senespeda are targeted by the same hostile attack or effect simultaneously, the Senespada becomes the only valid target for the attack or effect instead.</div>"
+      },
+      {
+        "name": "Entropic Anomaly",
+        "use": "",
+        "description": "<div>Whenever the Senespada takes non-Burn damage, it may choose to gain Resistance to that damage. Mark the damage you resist in this way as your Entropy. At the end of each of your turns, you take kinetic damage equal to your Entropy; this damage cannot be reduced or ignored in any way. Then, clear all Entropy. As a full action, you may clear all Entropy. 1/scene, you may clear all Entropy as a free action.</div>",
+        "actions": [
+          {
+            "name": "Clear Entropy (Full Action)",
+            "activation": "Full",
+            "detail": "<div>Clear all of your Entropy.</div>",
+            "cost": "0",
+            "pilot": false,
+            "synergy_locations": [],
+            "tech_attack": false,
+            "frequency": "Unlimited",
+            "init": "",
+            "trigger": ""
+          },
+          {
+            "name": "Clear Entropy (Free Action)",
+            "activation": "Free",
+            "detail": "<div>Clear all of your Entropy as a free action (1/scene).</div>",
+            "pilot": false,
+            "synergy_locations": [],
+            "tech_attack": false,
+            "frequency": "Unlimited",
+            "init": "",
+            "trigger": ""
+          }
+        ]
+      },
+      {
+        "name": "Event Horizon",
+        "use": "Round",
+        "description": "<div>1/round when an allied character would make a ranged weapon attack without the Blast, Burst, Line, or Cone properties, you may warp local spacetime as a reaction. As long as you are within Range of the weapon being used, that character may draw line of sight, cover,  and Range from your position for the attack instead of their own.</div>",
+        "actions": [
+          {
+            "name": "Activate Event Horizon",
+            "activation": "Reaction",
+            "detail": "<div>That character may draw line of sight, cover, and Range from your position for the attack instead of their own.</div>",
+            "pilot": false,
+            "synergy_locations": [],
+            "tech_attack": false,
+            "frequency": "1/round",
+            "init": "",
+            "trigger": "<div>An allied character would make a ranged weapon attack without the Blast, Burst, Line, or Cone properties, and you are within Range of that attack.</div>"
+          }
+        ]
+      }
+    ],
+    "core_system": {
+      "name": "ANHELO DE VACÍO",
+      "active_name": "Wormhole",
+      "active_effect": "<p>Choose a character within Sensors. They disappear from the battlefield and reappear in a different space within your Sensors. Then, choose one: you gain (Grit+2) Overshield, or clear one condition affecting you. This core power is Efficient and refunds 1 CP at the end of any scene in which it is used.</p>",
+      "activation": "Quick",
+      "description": "<p>“What he sought was always something lying ahead, and even if it was a matter of the past it was a past that changed gradually as he advanced on his journey, because the traveler's past changes according to the route he has followed: not the immediate past, that is, to which each day that goes by adds a day, but the more remote past. Arriving at each new city, the traveler finds again a past of his that he did not know he had: the foreignness of what you no longer are or no longer possess lies in wait for you in foreign, unpossessed places.”</p><p>— Italo Calvino, “Invisible Cities”</p>",
+      "deactivation": "",
+      "use": null,
+      "active_actions": [],
+      "active_bonuses": [],
+      "active_synergies": [],
+      "passive_name": "Boltzmann Well",
+      "passive_effect": "<p>Provoke: Roll a d6 Thermodynamics die, keeping the result. You may only keep one result at a time. If you roll this die while you already have a marked result, you must choose which result to keep. When another character within Sensors rolls a d6, you may replace that roll with the result of the Thermodynamics die after seeing it, consuming the die in the process.</p>",
+      "passive_actions": [],
+      "passive_bonuses": [],
+      "passive_synergies": [],
+      "deployables": [],
+      "counters": [
+        {
+          "id": "63de4b0c-e05a-4c1b-b639-fa7fc29a7426",
+          "name": "Thermodynamics Die",
+          "min": "1",
+          "max": "6",
+          "default_value": "3"
+        }
+      ],
+      "integrated": [],
+      "special_equipment": [],
+      "tags": []
+    },
+    "image_url": "https://i.imgur.com/RA626IE.png",
+    "y_pos": 15
+  }
+]

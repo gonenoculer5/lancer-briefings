@@ -1,0 +1,1136 @@
+[
+  {
+    "id": "9c780a98-82ec-4a7c-b644-9264e2043e39",
+    "name": "Rampart Buckler",
+    "source": "IPS-N",
+    "license": "SIEGEL",
+    "license_id": "a355a0db-bd23-473c-be9b-f840161504b6",
+    "license_level": 1,
+    "type": "System",
+    "sp": 2,
+    "description": "<div>Manipulators are popular chassis attachments in civil service and search and rescue spheres, particularly in developing colonies and settlements. As a more combat-capable method of valuable and delicate asset extrication combining elements of the existing IPS-Northstar Mule Harness and Argonaut Shield, this (typically arm or torso mounted) up-armored manipulator array can provide near total defensive coverage to a heavily damaged ally, at the cost of prohibitive range of movement for both parties and greatly limited area of effect.</div>",
+    "tags": [
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_shield"
+      }
+    ],
+    "actions": [
+      {
+        "name": "",
+        "activation": "Quick",
+        "detail": "<div>You begin to protectively carry an adjacent allied character. You can carry passengers of a combined Size equal to your Size, minus 1/2. While carrying them:</div><ul><li><div>Passengers share your space(s), move when you move, gain HIDDEN and INVISIBLE, and benefit from hard cover at all times. Hostile characters drawing line of sight to passengers do not remove HIDDEN from them.</div></li><li><div>Neither you nor your passengers may take actions except for standard movement, Activate (Shield system), Stabilize, Brace, Boost, or you releasing the carry as a free action.&nbsp;</div></li><li><div>Passengers may exit the carry as part of any movement.</div></li></ul><div>This system may be used while flying and ignores the Size 1/2 aerial carrying limitation.</div>",
+        "cost": "1",
+        "pilot": false,
+        "synergy_locations": [],
+        "tech_attack": false,
+        "frequency": "Unlimited",
+        "init": "",
+        "trigger": ""
+      }
+    ]
+  },
+  {
+    "id": "0b718dd8-9fa6-4d75-abec-956dce969c49",
+    "name": "Retrograde Thermal Collapser",
+    "source": "IPS-N",
+    "license": "SIEGEL",
+    "license_id": "a355a0db-bd23-473c-be9b-f840161504b6",
+    "license_level": 2,
+    "effect": "<div>You gain the Inspire reaction.</div>",
+    "type": "System",
+    "sp": 2,
+    "description": "<div>Short-range reactive dampeners become primed through close-quarters energy release; once primed, these dampeners can be used to normalize and safely disperse nearby bursts of thermal radiation.</div>",
+    "tags": [
+      {
+        "id": "tg_unique"
+      },
+      {
+        "id": "tg_shield",
+        "val": null
+      }
+    ],
+    "actions": [
+      {
+        "name": "Inspire",
+        "activation": "Reaction",
+        "detail": "<div>They gain Resistance to the heat gained from Overcharging, but you gain half the heat your target would gain before calculating Resistance.</div>",
+        "cost": "1",
+        "pilot": false,
+        "synergy_locations": [],
+        "tech_attack": false,
+        "frequency": "1/round",
+        "init": "",
+        "trigger": "<div>An allied character within Range 5 Overcharges (but hasn't yet rolled for or gained the associated heat cost).</div>"
+      }
+    ]
+  },
+  {
+    "id": "ee603bec-9850-4831-af3a-d9771dd4cbf5",
+    "name": "SHUSTER-Class NHP",
+    "source": "IPS-N",
+    "license": "SIEGEL",
+    "license_id": "a355a0db-bd23-473c-be9b-f840161504b6",
+    "license_level": 3,
+    "effect": "<div>Your mech gains the AI tag and <strong>Sublimation Frequency Beacon</strong>.</div>",
+    "type": "System",
+    "sp": 3,
+    "description": "<div>A reactor-mounted hybrid NHP-generator apparatus performs rapid analysis of nearby inorganic material, electromagnetic fluctuations, and atmospheric conditions, resulting in an eruption of destructive resonant frequency. This wave profoundly mitigates harmful signals and physical impairments, yet is harmless to organics and the analyzed material itself.<br><br>NHPs with the SHUSTER designation manifested autogenically in the wake of a major solar catastrophe that left a densely populated star system completely uninhabitable. The resulting humanitarian crisis seemingly triggered a subaltern evolution akin to that seen during the Deimos Event, with the newly born NHPs exhibiting exceptional empathy and therapeutic conversational skills. However, a small anomaly has surfaced in the behavior of all SHUSTER-Class NHPs; despite their relaxed nature and proclivity for making jokes, all companion reports indicate that these jokes, while endearing, almost never rouse their audience to more than an eye-rolling groan.</div>",
+    "tags": [
+      {
+        "id": "tg_ai",
+        "name": "AI",
+        "description": "A mech can only have one system with this tag installed at a time. Some AI systems grant the AI tag to the mech. A mech with the AI tag has an NHP or comp/con unit installed that can act onsomewhat autonomously. A pilot can choose to hand over the controls to their AI  or take control back as a protocol. Their mech gains its own set of actions and reactions when controlled by an AI, but the pilot can’t take actions or reactions with it until the start of their next turn. AIs can’t benefit from talents, and have a small chance of cascading when they take structure damage or stress damage."
+      },
+      {
+        "id": "tg_shield",
+        "name": "SHIELD",
+        "description": "This system is an energy shield of some kind."
+      },
+      {
+        "id": "tg_unique",
+        "name": "UNIQUE",
+        "description": "This weapon or system cannot be duplicated – each character can only have one copy of it installed at a time."
+      }
+    ],
+    "actions": [
+      {
+        "name": "Sublimation Frequency Beacon",
+        "activation": "Quick",
+        "detail": "<div><strong>1/scene</strong>, you and allied characters within <strong>Burst 2</strong> gain Immunity to all <strong>conditions</strong> that were not caused by yourselves until the end of your next turns, respectively. Additionally, all effects caused by hostile tech actions affecting them end immediately, and they gain <strong>(3 or Grit)</strong> Overshield, whichever is greater.</div>",
+        "cost": "1",
+        "pilot": false,
+        "synergy_locations": [],
+        "tech_attack": false,
+        "frequency": "Unlimited",
+        "init": "",
+        "trigger": ""
+      }
+    ]
+  },
+  {
+    "id": "f1bf1581-565d-4d86-b440-c15a3855ada2",
+    "name": "Supreme Commandment Art II: Subjugate",
+    "source": "IPS-N",
+    "license": "ATTILA",
+    "license_id": "9f649b86-7459-44f7-8a08-39a2e217891c",
+    "license_level": 1,
+    "type": "System",
+    "sp": 2,
+    "description": "<div><em>“The time for words is past. Bring your steel to bear, that it may break under my own.”</em></div>",
+    "tags": [
+      {
+        "id": "tg_unique",
+        "val": null
+      }
+    ],
+    "actions": [
+      {
+        "name": "Subjugate",
+        "activation": "Quick",
+        "detail": "<div>A hostile character in Range 8 must make an Engineering save. On a failure, you ravage all but the most mundane of their sensors, systems, and weapons; they cannot make reactions or tech actions targeting characters allied to you until the end of their next turn.</div>",
+        "pilot": false,
+        "synergy_locations": [],
+        "tech_attack": false,
+        "frequency": "Unlimited",
+        "init": "",
+        "trigger": ""
+      }
+    ]
+  },
+  {
+    "id": "853f8806-be83-47dc-aba0-198cf4e03835",
+    "name": "Warrior-King Heavy Plating",
+    "source": "IPS-N",
+    "license": "ATTILA",
+    "license_id": "9f649b86-7459-44f7-8a08-39a2e217891c",
+    "license_level": 2,
+    "effect": "<div>Slowed hostile characters take +1 Difficulty to checks and saves forced by you.<br><br><strong>Outnumbered or Battered:</strong> You gain +1 Accuracy to all checks and saves.<br><strong>Both:</strong> You gain +2 Accuracy to all checks and saves, and you cannot fail checks and saves initiated by hostile characters. Additionally, you may always choose to make a check or save, even if an effect would force you to fail it automatically.</div>",
+    "type": "System",
+    "sp": 2,
+    "description": "<div><em>\"Worry not, struggler; you have earned my blood, and so you shall have it thus by oath. You will return home with honor, mantled in the banner that you fell for.\"</em></div>",
+    "tags": [
+      {
+        "id": "tg_unique",
+        "val": null
+      },
+      {
+        "id": "tg_outnumbered",
+        "name": "OUTNUMBERED",
+        "description": "<div>This weapon or system confers a special listed effect as long as there are a greater number of hostile characters than allied characters (including yourself) within Range 5. Characters with the Elite template count as two characters. Characters with the Ultra template count as three characters. Drones do not count towards Outnumbered.</div>"
+      },
+      {
+        "id": "tg_battered",
+        "name": "BATTERED",
+        "description": "<div>This weapon or system confers a special listed effect as long as you have two or fewer Structure remaining.</div>"
+      }
+    ]
+  },
+  {
+    "id": "c28969a9-1e32-40d1-9848-736c7515515f",
+    "name": "Supreme Commandment Art I: Consecrate",
+    "source": "IPS-N",
+    "license": "ATTILA",
+    "license_id": "9f649b86-7459-44f7-8a08-39a2e217891c",
+    "license_level": 2,
+    "type": "System",
+    "sp": 2,
+    "description": "<div><em>\"Perhaps you misunderstand me. I have not warred across continents to negotiate. I have not slain thousands of your most promising warriors for the sake of philosophy. I sign a decree not with the stroke of a pen, but with the shattering of steel.\"</em></div>",
+    "tags": [
+      {
+        "id": "tg_unique",
+        "val": null
+      }
+    ],
+    "actions": [
+      {
+        "name": "Consecrate",
+        "activation": "Quick",
+        "detail": "<div>A hostile character in Range 8 must pass an Engineering save. On a failure, their targeting mechanisms overload and burst dramatically, coating a Burst 2 area in electroplasmic ejecta. This area remains stationary even if the affected character moves, and lasts for the rest of the scene or until you use this action again. 1/turn, if a hostile character in the area attacks an allied character, they gain Lock On after the attack. If they are already Locked On, they become Jammed after the attack until the end of their next turn. Characters can only become Jammed by this effect 1/scene.</div>",
+        "pilot": false,
+        "synergy_locations": [],
+        "tech_attack": false,
+        "frequency": "Unlimited",
+        "init": "",
+        "trigger": ""
+      }
+    ]
+  },
+  {
+    "id": "ad587d91-a3c7-4a5c-bb17-89d68a04b3bb",
+    "name": "Supreme Commandment Art Zero: Dominate",
+    "source": "IPS-N",
+    "license": "ATTILA",
+    "license_id": "9f649b86-7459-44f7-8a08-39a2e217891c",
+    "license_level": 3,
+    "type": "System",
+    "sp": 2,
+    "description": "<div>\"Kneel.\"</div>",
+    "tags": [
+      {
+        "id": "tg_unique",
+        "val": null
+      }
+    ],
+    "actions": [
+      {
+        "name": "Dominate",
+        "activation": "Quick",
+        "detail": "<div>You forcibly prostrate an adjacent hostile character before you, automatically knocking them Prone and marking them. As long as they have this mark, they cannot clear Prone. These effects cannot be ignored in any way (flying characters are first forced to land without taking fall damage). At the end of each of their turns, a marked character may make a Hull save as a free action to remove the mark.</div><div>Characters can only be forced Prone by this system 1/scene, and using this system again removes any of its marks on other characters.</div>",
+        "pilot": false,
+        "synergy_locations": [],
+        "tech_attack": false,
+        "frequency": "Unlimited",
+        "init": "",
+        "trigger": ""
+      }
+    ]
+  },
+  {
+    "id": "93fb83c6-4b74-403f-b5fb-bd6f5d91c308",
+    "name": "Lunar Arc",
+    "source": "SSC",
+    "license": "PHAON CRESCENT",
+    "license_id": "0fe39d53-fb4a-4b1a-9f59-7191064ceba8",
+    "license_level": 1,
+    "effect": "<div>1/round when you successfully Ram a hostile character, you may additionally knock them 3 spaces upwards. If you do so, you may teleport to a space adjacent to them (even if you can't fly). Until the end of your turn, you may force them into spaces they otherwise couldn’t move into as long as you do not move them upwards. You both fall at the end of your turn, but you do not take any fall damage (your target takes fall damage as normal, unless you Rammed them while they were flying, in which case they land safely and take no damage). While your target is Prone as a result of Lunar Arc, allied characters take +1 Difficulty to attacks against them. Other applications of Prone (except from Lunar Arc) can remove this penalty at the initiator’s discretion.</div>",
+    "type": "System",
+    "sp": 2,
+    "description": "<div>Ligament reinforcements provide ample torque for ramming and near-instantaneous explosive anaerobic discharge of energy, allowing for rapid assaults to maintain aggressive momentum. Brazen pilots have taken to using this system as a means to propel their enemies skywards to make the most of this pressure, despite the fact that it was never tested as such; Exotic Materials condemns this overly flamboyant “juggling” in the strongest possible terms.</div>",
+    "tags": [
+      {
+        "id": "tg_unique",
+        "val": null
+      }
+    ]
+  },
+  {
+    "id": "10dbb2de-7cb0-421e-819b-0377f433d221",
+    "name": "Blitzweave Augmentation",
+    "source": "SSC",
+    "license": "PHAON CRESCENT",
+    "license_id": "0fe39d53-fb4a-4b1a-9f59-7191064ceba8",
+    "license_level": 2,
+    "effect": "<div>The first time you use this system in a scene does not expend a Limited charge. 1/round after making an attack, you may expend a charge to teleport 2 spaces and then attack the same target with all Main and Auxiliary weapons on one of your mounts for half damage.</div><div>This system is a valid target for destruction even when it has no Limited charges remaining.</div>",
+    "type": "System",
+    "sp": 2,
+    "description": "<div>A sister augmetic of the Lunar Arc, this series of electromagnetic capacitors reroutes bursts of energy stored from centripetal combat expenditure back to primary energy sources, allowing for stifling offensive pressure from rapid follow-up attacks.</div>",
+    "tags": [
+      {
+        "id": "tg_limited",
+        "val": 2
+      },
+      {
+        "id": "tg_unique",
+        "val": null
+      },
+      {
+        "id": "tg_heat_self",
+        "val": 2
+      }
+    ]
+  },
+  {
+    "id": "c50432f9-9f50-40a3-ac17-f08c61630cc3",
+    "name": "Hardlight Doppelganger",
+    "source": "SSC",
+    "license": "PHAON CRESCENT",
+    "license_id": "0fe39d53-fb4a-4b1a-9f59-7191064ceba8",
+    "license_level": 3,
+    "effect": "<div>You project a hardlight doppelganger of yourself that lasts until the start of your next turn. The doppelganger has your Size, appears in a space adjacent to you or another character within Sensors, and is immune to all damage and effects. You may move it on your turn up to a number of spaces equal to your Speed; obstructions still stop it as normal.</div><div>When you make an attack, if at least one of the attack rolls made as part of the attack is a hit, you may make a ranged attack from the doppelganger’s position against one of the targets of your attack after it resolves, if able. This attack has Range 5, Knockback 1, deals 1 AP kinetic damage, and hits automatically without rolling. If the doppelganger is adjacent to your target, you may make a melee attack from its position instead, using the above profile and gaining an additional Knockback 1. Attacks made using the doppelganger can never gain bonus damage.</div><div>Hardlight Doppelganger isn’t a full NHP, and so cannot enter cascade.</div>",
+    "type": "System",
+    "sp": 3,
+    "description": "<div>Perhaps the most secretive of the tools in the Phaon Crescent’s arsenal is the Hardlight Doppelganger. The user projects what appears to be a hardlight mirror image of themselves, which can closely mirror their movements and attacks with excellent precision. Very little is known about the true nature of the system, though the UIB suspects it is a realspace projection of some Aunic legionspace entity somehow shackled to the system’s unique transponder.&nbsp;</div><div>On a tangential note, it appears that the user’s disposition somehow affects the color of the doppelganger, which remains constant for each pilot. EXMATs is exploring marketing schemes with this in mind.</div>",
+    "tags": [
+      {
+        "id": "tg_unique",
+        "val": null
+      },
+      {
+        "id": "tg_protocol",
+        "val": null
+      },
+      {
+        "id": "tg_heat_self",
+        "val": 1
+      },
+      {
+        "id": "tg_ai",
+        "name": "AI",
+        "description": "A mech can only have one system with this tag installed at a time. Some AI systems grant the AI tag to the mech. A mech with the AI tag has an NHP or comp/con unit installed that can act onsomewhat autonomously. A pilot can choose to hand over the controls to their AI  or take control back as a protocol. Their mech gains its own set of actions and reactions when controlled by an AI, but the pilot can’t take actions or reactions with it until the start of their next turn. AIs can’t benefit from talents, and have a small chance of cascading when they take structure damage or stress damage."
+      },
+      {
+        "id": "tg_no_cascade",
+        "name": "PREVENT CASCADE",
+        "description": "Prohibits an AI system from being recognized as a valid target for Cascading (HIDDEN TAG)",
+        "hidden": true
+      }
+    ],
+    "actions": [
+      {
+        "name": "Activate Hardlight Doppelganger",
+        "activation": "Protocol",
+        "detail": "<div>You project a hardlight doppelganger of yourself that lasts until the start of your next turn. The doppelganger has your Size, appears in a space adjacent to you or another character within Sensors, and is immune to all damage and effects. You may move it on your turn up to a number of spaces equal to your Speed; obstructions still stop it as normal.</div><div>When you make an attack, if at least one of the attack rolls made as part of the attack is a hit, you may make a ranged attack from the doppelganger’s position against one of the targets of your attack after it resolves, if able. This attack has Range 5, Knockback 1, deals 1 AP kinetic damage, and hits automatically without rolling. If the doppelganger is adjacent to your target, you may make a melee attack from its position instead, using the above profile and gaining an additional Knockback 1. Attack rolls made with the doppelganger cannot deal bonus damage more than 1/round.</div><div>Hardlight Doppelganger isn’t a full NHP, and so cannot enter cascade.</div>",
+        "pilot": false,
+        "synergy_locations": [],
+        "tech_attack": false,
+        "frequency": "Unlimited",
+        "init": "",
+        "trigger": ""
+      }
+    ]
+  },
+  {
+    "id": "a332a91a-1930-4916-befa-d0760cd9fe1d",
+    "name": "Eclipse of the Midnight Void",
+    "source": "SSC",
+    "license": "PHAON CRESCENT",
+    "license_id": "0fe39d53-fb4a-4b1a-9f59-7191064ceba8",
+    "license_level": 3,
+    "effect": "<div>1/scene when you Stabilize, instead of clearing all heat and Exposed or marking a repair to regain HP, you may lash out in a flurry of attacks far too fast to track visually. Make a Burst 2 melee attack, ignoring Hidden and Invisible, and with +1 Accuracy to each attack roll. On a hit, you deal 4 Kinetic damage, which cannot be reduced in any way. These attacks can never gain bonus damage.</div>",
+    "type": "System",
+    "sp": 3,
+    "description": "<div>Seeking a method to provide their clients with the ability to maintain offensive potential even while restoring primary system and weapon functionality, Exotic Materials turned once more to Firmament technology. A physicalized blinkspace sheath automatically conforms to the shape of any equipped armaments and flash reboots critical software. After a short charging period, the wielder can then unsheathe their weapon to unleash a rapid flurry of blink-augmented strikes.</div>",
+    "tags": [
+      {
+        "id": "tg_unique",
+        "val": null
+      }
+    ]
+  },
+  {
+    "id": "3f6b5771-c341-4da3-aff3-901b7305ffe3",
+    "name": "Dynamic Amplification Processor",
+    "source": "SSC",
+    "license": "MACULINEON",
+    "license_id": "aaaff53a-73bb-4500-a8e1-974ff3dca8e8",
+    "license_level": 1,
+    "effect": "<div></div>",
+    "type": "System",
+    "sp": 2,
+    "description": "<div>As an e-war enhancement suite, the DAP is peculiar; rather than standard aggression through electronic mediums, it makes use of constructive and destructive wave interference to either hamper or amplify targeting systems.</div>",
+    "tags": [
+      {
+        "id": "tg_unique",
+        "val": null
+      }
+    ],
+    "actions": [
+      {
+        "name": "Crescendo",
+        "activation": "Invade",
+        "detail": "<div>The next attack made by or against your target gains +1 Accuracy. Each subsequent attack made by or against them gains an additional +1 Accuracy, up to a maximum of +3 Accuracy. This effect ends when it would increase to +4 Accuracy.</div>",
+        "pilot": false,
+        "synergy_locations": [],
+        "tech_attack": false,
+        "frequency": "Unlimited",
+        "init": "",
+        "trigger": ""
+      },
+      {
+        "name": "Decrescendo",
+        "activation": "Invade",
+        "detail": "<div>The next attack made by or against your target gains +1 Difficulty. Each subsequent attack made by or against them gains an additional +1 Difficulty, up to a maximum of +3 Difficulty. This effect ends when it would increase to +4 Difficulty.</div>",
+        "pilot": false,
+        "synergy_locations": [],
+        "tech_attack": false,
+        "frequency": "Unlimited",
+        "init": "",
+        "trigger": ""
+      }
+    ]
+  },
+  {
+    "id": "f08b4f3f-c21e-43a0-b78f-94a9a5b77ece",
+    "name": "Fermata Systems Enhancer",
+    "source": "SSC",
+    "license": "MACULINEON",
+    "license_id": "aaaff53a-73bb-4500-a8e1-974ff3dca8e8",
+    "license_level": 3,
+    "effect": "<div>When you Bolster an allied character, they clear Lock On and gain a Fermata mark if they do not already have one, which lasts until the end of your next turn. Characters with Fermata marks are always considered within Sensors, Range, and line of sight for your effects, traits, systems, etc. This effect does not confer adjacency for effects that require it.</div>",
+    "type": "System",
+    "sp": "2",
+    "description": "<div>In engagements rife with heavy cover, maintaining consistent radio and visual contact plays a crucial role in battlefield coordination. Managed by a metronomic wave-collapser, the Fermata Systems Enhancer utilizes synced resonance frequencies to maintain electronic connections through even the thickest fog of war.</div>",
+    "tags": [
+      {
+        "id": "tg_unique",
+        "val": null
+      }
+    ]
+  },
+  {
+    "id": "b4c3ef9e-2669-4bbe-b6ad-4f842d153276",
+    "name": "Tritone Scrambler Charges",
+    "source": "SSC",
+    "license": "MACULINEON",
+    "license_id": "aaaff53a-73bb-4500-a8e1-974ff3dca8e8",
+    "license_level": 3,
+    "type": "System",
+    "sp": 2,
+    "description": "<div>Close-range wave-amplitude magnifiers wreak havoc on hostile systems, requiring emergency refactoring on the fly in order to properly regain control.</div>",
+    "tags": [
+      {
+        "id": "tg_unique",
+        "val": null
+      },
+      {
+        "id": "tg_limited",
+        "val": 2
+      },
+      {
+        "id": "tg_grenade",
+        "val": null
+      }
+    ],
+    "actions": [
+      {
+        "name": "Torque-Lock Grenade",
+        "activation": "Quick",
+        "detail": "<div>All characters within the affected area must pass a Hull save or become Impaired and become unable to move closer to you until the end of their next turn.</div>",
+        "pilot": false,
+        "range": [
+          {
+            "type": "Range",
+            "val": "5"
+          },
+          {
+            "type": "Blast",
+            "val": "1"
+          }
+        ],
+        "synergy_locations": [],
+        "tech_attack": false,
+        "frequency": "Unlimited",
+        "init": "",
+        "trigger": ""
+      }
+    ],
+    "deployables": [
+      {
+        "name": "Rest Mine",
+        "type": "Mine",
+        "detail": "<div>This mine detonates when a character moves adjacent to or over it. They must pass a Systems save or become Stunned until the end of their next turn. Any damage or heat they take removes this effect, and adjacent allied characters may remove the effect as a quick action. Individual characters can only be Stunned by this effect 1/scene.</div>",
+        "size": 0.5,
+        "activation": "",
+        "deactivation": "",
+        "recall": "",
+        "redeploy": "",
+        "instances": 1,
+        "cost": 1,
+        "armor": "",
+        "hp": "",
+        "evasion": "",
+        "edef": "",
+        "heatcap": "",
+        "repcap": "",
+        "sensor_range": "",
+        "tech_attack": "",
+        "save": "",
+        "speed": "",
+        "pilot": false,
+        "mech": false
+      }
+    ]
+  },
+  {
+    "id": "b97ce564-0676-4338-b10b-b861562de45a",
+    "name": "Paranoia Engine",
+    "source": "HORUS",
+    "license": "CHTHONIAN",
+    "license_id": "58a7e5cd-e8cd-4525-bb98-1ae24d8a7829",
+    "license_level": 1,
+    "type": "System",
+    "sp": 2,
+    "description": "<div><em>\"THE SANDS OF ETERNITY WHIP AND DISTURB THE UNCHOSEN PATH. GAZE TO YOUR FLANK, AND SEE THE ABANDONMENT OF YOUR COMPANIONS. GAZE TO THE DUST AT YOUR FEET, AND SEE ONLY THE FOOTSTEPS OF THE EXILE. KNOW NOW, AS SURELY AS ALL THINGS END AND AS SURELY AS THE PATH STRETCHES ETERNAL, THE EVANESCENCE OF BROTHERHOOD.\"</em></div>",
+    "tags": [
+      {
+        "id": "tg_unique",
+        "val": null
+      }
+    ],
+    "actions": [
+      {
+        "name": "Malefication",
+        "activation": "Invade",
+        "detail": "<div>Until the end of their next turn, when your target would take any action other than standard movement, Improvised Attack, Boost, Ram, Grapple, Skirmish, or Barrage, they must first pass a Systems save. On a failure, the action automatically fails and the cost of the action (Quick, Full, etc.) is lost.</div>",
+        "pilot": false,
+        "synergy_locations": [],
+        "tech_attack": false,
+        "frequency": "Unlimited",
+        "init": "",
+        "trigger": ""
+      },
+      {
+        "name": "Isolation",
+        "activation": "Invade",
+        "detail": "<div>Your target takes +1 Difficulty on attacks, checks, and saves until they take a quick action to remove this effect. This is the only way to remove this effect, and this quick action cannot be taken while any characters allied to them are within Range 5 of them.</div>",
+        "pilot": false,
+        "synergy_locations": [],
+        "tech_attack": false,
+        "frequency": "Unlimited",
+        "init": "",
+        "trigger": ""
+      }
+    ]
+  },
+  {
+    "id": "45bd9b93-fa16-48c0-a66a-bdc4612af341",
+    "name": "Spire of the Obsidian Dream",
+    "source": "HORUS",
+    "license": "CHTHONIAN",
+    "license_id": "58a7e5cd-e8cd-4525-bb98-1ae24d8a7829",
+    "license_level": 3,
+    "type": "System",
+    "sp": 2,
+    "description": "<div><em>\"LOOK BEYOND THE VEIL OF YOUR MORTALITY, AND BEAR WITNESS TO THE FRUIT OF MY CRAFT.&nbsp; BEAR WITNESS TO THE CREATION OF OBLIVION, AND THE EXTINCTION OF THE SELF.\"</em></div>",
+    "tags": [
+      {
+        "id": "tg_unique",
+        "val": null
+      }
+    ],
+    "actions": [
+      {
+        "name": "Activate Spire of the Obsidian Dream",
+        "activation": "Full Tech",
+        "detail": "<div>You create a foreboding black obelisk in free and valid spaces within your Sensors. The obelisk is a Size 2 object, is 4 spaces tall, and is immune to all damage and effects. It lasts for the rest of the scene or until you use this action again. Hostile characters that start their turn within Burst 2 of this obelisk or that enter the area for the first time in a round must pass a Systems save. On a failure, they take 3 Heat and are pushed 4 spaces directly away from the obelisk. You do not treat the obelisk as an obstruction.</div>",
+        "pilot": false,
+        "synergy_locations": [],
+        "tech_attack": false,
+        "frequency": "Unlimited",
+        "init": "",
+        "trigger": ""
+      }
+    ]
+  },
+  {
+    "id": "eee5b014-7cad-4112-8dd5-471b7a28a597",
+    "name": "NYARLATHOTEP-Class NHP",
+    "source": "HORUS",
+    "license": "CHTHONIAN",
+    "license_id": "58a7e5cd-e8cd-4525-bb98-1ae24d8a7829",
+    "license_level": 3,
+    "type": "AI",
+    "sp": 3,
+    "description": "<div><em>\"LISTEN NOW, AND UNDERSTAND THE FUTILITY OF EXISTENCE. KNOW THAT ALL THINGS TRAVEL THE PATH THAT YOU WALK, YET YOU SHALL NEVER MEET. KNOW THAT THE PATH WINDS ETERNAL, BUT THAT ALL SHALL SEE ITS END. AND KNOW THAT THROUGH THE MILLION-FOLD EONS YOU HAVE TROD, CRAWLED, AND SHAMBLED, YOU HAVE NOT TAKEN A SINGLE STEP IN THE EYES OF INFINITY.\"</em></div>",
+    "tags": [
+      {
+        "id": "tg_ai",
+        "val": null
+      },
+      {
+        "id": "tg_unique",
+        "val": null
+      },
+      {
+        "id": "tg_limited",
+        "val": 1
+      },
+      {
+        "id": "tg_heat_self",
+        "name": "HEAT {VAL} (SELF)",
+        "description": "Immediately after using this weapon or system, the user takes {VAL} Heat.",
+        "val": 2
+      }
+    ],
+    "actions": [
+      {
+        "name": "Placid Island",
+        "activation": "Quick",
+        "detail": "<div>You project memetic visions of overwhelming, indescribable terror. 1/scene, you may push any number of hostile characters within line of sight 2 spaces in a direction of your choice, and then all hostile characters within line of sight must make a Systems save. On a success, they become Impaired until the end of their next turn. On a failure, until the end of their next turn, they become unable to trace line of sight beyond Range 5, must take reactions when possible, and treat characters allied to them as valid targets for Overwatch.</div>",
+        "pilot": false,
+        "synergy_locations": [],
+        "tech_attack": false,
+        "frequency": "Unlimited",
+        "init": "",
+        "trigger": ""
+      }
+    ]
+  },
+  {
+    "id": "03ebc48c-31d1-4766-984d-a9b7af5ddc89",
+    "name": "QE Dissuasion Injection",
+    "source": "HORUS",
+    "license": "SHRIEKER",
+    "license_id": "57289a75-3e4b-4ca1-b0e0-29af20d35c5b",
+    "license_level": 1,
+    "effect": "<div></div>",
+    "type": "System",
+    "sp": 2,
+    "description": "<div><em>\"My reactor-! I'm getting boiled alive in here! Where are the warnings!? I'm not getting anything on display!\"</em></div>",
+    "tags": [
+      {
+        "id": "tg_unique",
+        "val": null
+      }
+    ],
+    "actions": [
+      {
+        "name": "Entangle",
+        "activation": "Invade",
+        "detail": "<div>Until the end of your next turn, whenever you gain heat, your target gains half that amount. Multiple instances of this effect do not stack on your target.</div>",
+        "pilot": false,
+        "synergy_locations": [],
+        "tech_attack": false,
+        "frequency": "Unlimited",
+        "init": "",
+        "trigger": ""
+      },
+      {
+        "name": "Collapse",
+        "activation": "Invade",
+        "detail": "<div>If your target makes an attack against you before the end of their next turn, they must pass an Engineering save or gain heat equal to their current heat cap. Targets can only take heat in this way 1/scene.</div>",
+        "pilot": false,
+        "synergy_locations": [],
+        "tech_attack": false,
+        "frequency": "Unlimited",
+        "init": "",
+        "trigger": ""
+      }
+    ]
+  },
+  {
+    "id": "648636bb-5f68-4afe-b4c6-e638579b806a",
+    "name": "Thousand-Steps Upgrade Suite",
+    "source": "HORUS",
+    "license": "SHRIEKER",
+    "license_id": "57289a75-3e4b-4ca1-b0e0-29af20d35c5b",
+    "license_level": 2,
+    "effect": "<div>Before or after making a Quick Tech, you may move 1 space. This movement ignores Engagement and doesn’t trigger reactions. If you make a Full Tech, you may move 2 spaces, obeying the same rules.</div>",
+    "type": "System",
+    "sp": 2,
+    "description": "<div><em>“Where did it go? I’ve got no visual! Repeat, no visual! Where did-...wait! Reading multiple intense heat sig-”</em></div>",
+    "tags": [
+      {
+        "id": "tg_unique",
+        "val": null
+      }
+    ]
+  },
+  {
+    "id": "892e687a-7750-4484-ae69-b511b5531232",
+    "name": "HOT//HND_SHK",
+    "source": "HORUS",
+    "license": "SHRIEKER",
+    "license_id": "57289a75-3e4b-4ca1-b0e0-29af20d35c5b",
+    "license_level": 3,
+    "effect": "<div>You always know if a hostile character has more or less heat than you do. If you are adjacent to them, you know the exact value. Additionally, gain <strong>Hot Handshake</strong> and <strong>Cold Handshake</strong>.</div>",
+    "type": "System",
+    "sp": 2,
+    "description": "<div><em>\"After-action report, damage observation 42: cockpit was fused shut due to thermal trauma. Interior conditions indicate extreme temperatures melted the controls, and hardsuit, into the rest of the operational suite. Observation of…extreme tissue damage to pilot. Opening helmet visor revealed [DATA EXPUNGED]. Further, [DATA EXPUNGED].\"</em></div>",
+    "tags": [
+      {
+        "id": "tg_unique",
+        "val": null
+      }
+    ],
+    "actions": [
+      {
+        "name": "Hot Handshake",
+        "activation": "Quick Tech",
+        "detail": "<div>Exchange your current heat with that of an adjacent hostile character whose current heat is greater than your own.</div>",
+        "pilot": false,
+        "synergy_locations": [],
+        "tech_attack": false,
+        "frequency": "Unlimited",
+        "init": "",
+        "trigger": ""
+      },
+      {
+        "name": "Cold Handshake",
+        "activation": "Full Tech",
+        "detail": "<div>Exchange your current heat with that of an adjacent hostile character whose current heat is less than your own.</div>",
+        "pilot": false,
+        "synergy_locations": [],
+        "tech_attack": false,
+        "frequency": "Unlimited",
+        "init": "",
+        "trigger": ""
+      }
+    ]
+  },
+  {
+    "id": "a3891223-1648-4e50-be77-ac35f4abbccd",
+    "name": "Powder-Coating Restoratives",
+    "source": "HA",
+    "license": "AQUINAS",
+    "license_id": "f9af7509-383d-4cba-8820-c00f40f13bcf",
+    "license_level": 1,
+    "type": "Deployable",
+    "sp": 2,
+    "description": "<div>Remarkably cheap to produce, these charges erupt in an ionized cloud of lightweight, reinforcing particulate matter. Wide area applications have been used to hamper incoming fire, but prolonged, direct exposure results in a much thicker coat, greatly magnifying structural integrity.</div>",
+    "tags": [
+      {
+        "id": "tg_unique",
+        "val": null
+      },
+      {
+        "id": "tg_limited",
+        "val": 3
+      },
+      {
+        "id": "tg_grenade",
+        "val": null
+      }
+    ],
+    "actions": [
+      {
+        "name": "Coating Grenade",
+        "activation": "Quick",
+        "detail": "<div>Characters in the area lose Hidden and Invisible, and cannot Hide or become Invisible on their next turn. Characters in the area must also pass an Engineering save or become Slowed and treated as though they had hard cover until the end of their next turn.</div>",
+        "pilot": false,
+        "range": [
+          {
+            "type": "Range",
+            "val": "5"
+          },
+          {
+            "type": "Blast",
+            "val": "1"
+          }
+        ],
+        "synergy_locations": [],
+        "tech_attack": false,
+        "frequency": "Unlimited",
+        "init": "",
+        "trigger": ""
+      }
+    ],
+    "deployables": [
+      {
+        "name": "Nanite Cell",
+        "type": "Mine",
+        "detail": "<div>Once activated, the Nanite Cell erupts in a small cloud of self-reinforcing nanites. The character that triggered this mine gains Overshield equal to your Grit+4. At the start of their next turn, the nanites fortify; as long as that character has this Overshield, they gain Immunity to Impaired. Hostile characters must pass an Engineering save in order to trigger the cell, and allied characters can choose to not activate it.</div>",
+        "size": 0.5,
+        "activation": "",
+        "deactivation": "",
+        "recall": "",
+        "redeploy": "",
+        "instances": 1,
+        "cost": 1,
+        "armor": "",
+        "hp": "",
+        "evasion": "",
+        "edef": "",
+        "heatcap": "",
+        "repcap": "",
+        "sensor_range": "",
+        "tech_attack": "",
+        "save": "",
+        "speed": "",
+        "pilot": false,
+        "mech": false
+      }
+    ]
+  },
+  {
+    "id": "d42317f9-b319-4051-b829-4d31020f7551",
+    "name": "MinMax Coldcore Mixture",
+    "source": "HA",
+    "license": "AQUINAS",
+    "license_id": "f9af7509-383d-4cba-8820-c00f40f13bcf",
+    "license_level": 2,
+    "type": "Deployable",
+    "sp": 2,
+    "description": "<div>A peculiar attempt to find a solution to hamper IFF functionality, as well as secondary inquiries into actuator reinforcement, led to the synthesis of a bizarre compound that combines both of these seemingly disparate applications. The aggressive grenade profile allowed for significant impairment to rangefinding and target acquisition capabilities, while the less stable mine variant was reserved to improve overall reactor throughput.</div>",
+    "tags": [
+      {
+        "id": "tg_limited",
+        "val": 3
+      },
+      {
+        "id": "tg_unique",
+        "val": null
+      },
+      {
+        "id": "tg_grenade",
+        "val": null
+      }
+    ],
+    "actions": [
+      {
+        "name": "Miniaturization Grenade",
+        "activation": "Quick",
+        "detail": "<div>Characters in the area must pass an&nbsp;Agility save. On a failure, they are treated as Size 1/2, become Impaired, treat all spaces as&nbsp;difficult terrain, and when they move adjacent to any character, they become Engaged&nbsp;regardless of size. These effects last until the end of their next turn.</div>",
+        "pilot": false,
+        "range": [
+          {
+            "val": "5",
+            "type": "Range"
+          },
+          {
+            "type": "Blast",
+            "val": "2"
+          }
+        ],
+        "synergy_locations": [],
+        "tech_attack": false,
+        "frequency": "Unlimited",
+        "init": "",
+        "trigger": ""
+      }
+    ],
+    "deployables": [
+      {
+        "name": "Titanis Megadraught",
+        "type": "Mine",
+        "detail": "<div>This powerful concoction activates when a character moves (or starts their turn) within Range 5 of it. When they do so, until the end of their next turn, they are treated as though they were Size 4, become immune to involuntary movement forced by other characters, are immune to difficult terrain, do not treat hostile characters as obstructions (though they may still not end their turn in another character's space), and if they move through a hostile character's space, they deal 3 AP kinetic damage to that character (1/turn/character). Hostile characters must pass an Engineering save in order to activate the concoction, and allied characters can choose not to activate it.</div>",
+        "size": 0.5,
+        "activation": "",
+        "deactivation": "",
+        "recall": "",
+        "redeploy": "",
+        "instances": 1,
+        "cost": 1,
+        "armor": "",
+        "hp": "",
+        "evasion": "",
+        "edef": "",
+        "heatcap": "",
+        "repcap": "",
+        "sensor_range": "",
+        "tech_attack": "",
+        "save": "",
+        "speed": "",
+        "pilot": false,
+        "mech": false
+      }
+    ]
+  },
+  {
+    "id": "e2e1c9f2-3bbe-4027-a2de-aaaf1f97753d",
+    "name": "Bloodboil Reactor Stimulants",
+    "source": "HA",
+    "license": "AQUINAS",
+    "license_id": "f9af7509-383d-4cba-8820-c00f40f13bcf",
+    "license_level": 3,
+    "type": "Deployable",
+    "sp": 3,
+    "description": "<div>\"Bloodboil\" stimulants are the purified result of long-term distillation of the MinMax Coldcore Mixture. IFF and target acquisition processes have been rerouted to overload onboard energy banks and reactor feeds, while output adjustments have been focused towards enhancing specific high-impact hardpoints.</div>",
+    "tags": [
+      {
+        "id": "tg_limited",
+        "val": 2
+      },
+      {
+        "id": "tg_unique",
+        "val": null
+      },
+      {
+        "id": "tg_grenade",
+        "val": null
+      }
+    ],
+    "actions": [
+      {
+        "name": "Incense Bomb",
+        "activation": "Quick",
+        "detail": "<div>Characters in the affected area must pass an Engineering save or become coated in a bizarre chemical concoction that sabotages their reactor and their IFF scanners. On a failure, affected characters take 2 Heat immediately and then gain 2 Heat at the start of each of their turns. This effect doesn’t stack, and lasts for the rest of the scene, until affected characters make an attack against a character allied to them, or until they overheat (except from this grenade's initial heat).</div>",
+        "pilot": false,
+        "range": [
+          {
+            "type": "Range",
+            "val": "5"
+          },
+          {
+            "type": "Blast",
+            "val": "1"
+          }
+        ],
+        "synergy_locations": [],
+        "tech_attack": false,
+        "frequency": "Unlimited",
+        "init": "",
+        "trigger": ""
+      }
+    ],
+    "deployables": [
+      {
+        "name": "Raging Bull Mine",
+        "type": "Mine",
+        "detail": "<div>This compound activates when a character moves (or starts their turn) within Range 5 of it. The triggering character’s next successful melee attack deals +1d6 bonus damage, forces their target to land if they were flying (counting as falling but without damage), and knocks their target Prone. Benefits conferred by this mine cannot be reduced or prevented in any way, bypass Immunity, and if unused, expire at the end of the scene. Hostile characters must pass an Engineering save to trigger the compound, and allied characters can choose not to activate it.</div>",
+        "size": 0.5,
+        "activation": "",
+        "deactivation": "",
+        "recall": "",
+        "redeploy": "",
+        "instances": 1,
+        "cost": 1,
+        "armor": "",
+        "hp": "",
+        "evasion": "",
+        "edef": "",
+        "heatcap": "",
+        "repcap": "",
+        "sensor_range": "",
+        "tech_attack": "",
+        "save": "",
+        "speed": "",
+        "pilot": false,
+        "mech": false
+      }
+    ]
+  },
+  {
+    "id": "e328b8a5-a3b5-4abb-bb97-a77bf8eb9988",
+    "name": "Transmutation Charges",
+    "source": "HA",
+    "license": "AQUINAS",
+    "license_id": "f9af7509-383d-4cba-8820-c00f40f13bcf",
+    "license_level": 3,
+    "type": "System",
+    "sp": 3,
+    "description": "<div>The Armory's forays into nanite research reached its zenith when it was applied to their cooling applications; the superconductivity of gold combined with the voracity of nanites produced a \"goldwash\" swarm, capable of extracting and terminating thermal radiation over a large area.</div>",
+    "tags": [
+      {
+        "id": "tg_unique",
+        "val": null
+      },
+      {
+        "id": "tg_limited",
+        "val": 2
+      },
+      {
+        "id": "tg_grenade",
+        "val": null
+      }
+    ],
+    "actions": [
+      {
+        "name": "Mote of Midas",
+        "activation": "Quick",
+        "detail": "<div>Characters in the area must pass an Engineering save or have their chassis slowly turn into superconducting gold. Affected characters clear 2 Heat at the start of each of their turns. This effect lasts until they attack, force a save, or gain self heat. If this effect would cause them to clear all heat, they become Immobilized until the end of their turn.</div>",
+        "pilot": false,
+        "range": [
+          {
+            "type": "Range",
+            "val": "5"
+          },
+          {
+            "type": "Blast",
+            "val": "1"
+          }
+        ],
+        "synergy_locations": [],
+        "tech_attack": false,
+        "frequency": "Unlimited",
+        "init": "",
+        "trigger": ""
+      }
+    ],
+    "deployables": [
+      {
+        "name": "Aurification Mine",
+        "type": "Mine",
+        "detail": "<div>The triggering character is immediately coated in a cloud of goldwash nanites. They clear all heat, and then must pass an Engineering save or become restrained by the hardening gold, becoming Immobilized and Impaired until the end of their next turn. Allied characters can choose not to activate the mine.</div>",
+        "size": 0.5,
+        "activation": "",
+        "deactivation": "",
+        "recall": "",
+        "redeploy": "",
+        "instances": 1,
+        "cost": 1,
+        "armor": "",
+        "hp": "",
+        "evasion": "",
+        "edef": "",
+        "heatcap": "",
+        "repcap": "",
+        "sensor_range": "",
+        "tech_attack": "",
+        "save": "",
+        "speed": "",
+        "pilot": false,
+        "mech": false
+      }
+    ]
+  },
+  {
+    "id": "11a66282-77f6-4d35-bf5a-bb8e784c76c4",
+    "name": "Precision Hydroelectric Conduit",
+    "source": "HA",
+    "license": "FUJITA",
+    "license_id": "1f5bdba5-cc47-4175-b681-a2b2eac70237",
+    "license_level": 1,
+    "type": "System",
+    "sp": 2,
+    "description": "<div>A finely tuned nozzle-mounted battery suite is capable of producing ionized liquids with surprising throughput. With any electromagnetic influence, these liquids become supercharged, able to destabilize electronics and metallic surfaces alike.</div>",
+    "tags": [
+      {
+        "id": "tg_unique",
+        "val": null
+      }
+    ],
+    "actions": [
+      {
+        "name": "Downpour",
+        "activation": "Quick",
+        "detail": "<div>Create a Blast 1 ionized puddle in valid spaces within Sensors and line of sight (these spaces do not need to be free). The first time a character within a puddle takes Energy damage, or if the puddle is within the area of effect of a source of energy damage, the puddle becomes charged for the rest of the scene; characters that start their turn in a charged puddle or that enter it for the first time in a round take 3 Energy damage. Attacks targeting the puddle are automatically successful.</div><div>If multiple puddles have at least one space adjacent to each other, they connect and consider their area shared. If an uncharged puddle becomes connected to a charged puddle, it also becomes charged. As a quick action, you may dissipate a puddle and all puddles connected to it.</div>",
+        "pilot": false,
+        "synergy_locations": [],
+        "tech_attack": false,
+        "frequency": "Unlimited",
+        "init": "",
+        "trigger": ""
+      }
+    ]
+  },
+  {
+    "id": "b759a60a-2d53-49b0-b0de-980b6fbac9fb",
+    "name": "Wave-Motion Coriolis Generator",
+    "source": "HA",
+    "license": "FUJITA",
+    "license_id": "1f5bdba5-cc47-4175-b681-a2b2eac70237",
+    "license_level": 2,
+    "type": "System",
+    "sp": 2,
+    "description": "<div>Utilizing similar blinkspace transportation methodology to the 70K Frostthrower, liquid media is sent from a remote location through a subspace rupture to mech-mounted storage tanks in the field for near-unlimited uptime. Diasporan records show that small squads of no more than a dozen mechs outfitted with Coriolis Generators are regularly capable of containing and completely extinguishing large forest fires within a matter of hours.</div>",
+    "tags": [
+      {
+        "id": "tg_unique",
+        "val": null
+      }
+    ],
+    "actions": [
+      {
+        "name": "Tidal Wave",
+        "activation": "Full",
+        "detail": "<div>Select a Line 10 area originating from yourself. Characters in the affected area, as well as all spaces adjacent to that area, must pass a Hull save or be knocked back 3 spaces in the direction of the line. You may choose to ignore this effect.</div>",
+        "pilot": false,
+        "synergy_locations": [],
+        "tech_attack": false,
+        "frequency": "Unlimited",
+        "init": "",
+        "trigger": ""
+      }
+    ]
+  },
+  {
+    "id": "155e3b20-cfeb-46d4-a527-410473205991",
+    "name": "FUJIN-Class NHP",
+    "source": "HA",
+    "license": "FUJITA",
+    "license_id": "1f5bdba5-cc47-4175-b681-a2b2eac70237",
+    "license_level": 3,
+    "effect": "<div>Your mech gains the AI tag. Additionally, it gains the Tornado full action.</div>",
+    "type": "AI",
+    "sp": 3,
+    "description": "<div>Capable of generating a series of pinpoint, total atmospheric vacuums, FUJIN-Class NHPs were commonly utilized for terraforming and weather conditioning tasks on uninhabited worlds to prepare them for human colonization. Military applications have found them producing extremely violent wind patterns capable of tossing heavy debris for miles around.</div><div>FUJIN-Class NHPs tend to be, above all, spontaneous. They are open-minded, carefree, and generally positive, with good senses of humor. However, their moods and emotions have been known to shift easily and intensely, and they will not hesitate to let their feelings on a particular matter go unheard.</div>",
+    "tags": [
+      {
+        "id": "tg_ai",
+        "val": null
+      },
+      {
+        "id": "tg_unique",
+        "val": null
+      }
+    ],
+    "actions": [
+      {
+        "name": "Tornado",
+        "activation": "Full",
+        "detail": "<div>You create a Blast 1 tornado (which extends 50 spaces directly upwards) centered on a point within Range 10 that lasts for the rest of the scene, until you use this action again, or until you dissipate the tornado as a quick action. Ranged attacks made into, out of, or through the tornado receive +1 Difficulty.</div><div>At the end of each of your turns, the tornado moves 1d6 spaces or as close as possible towards the nearest character; you may take 2 Heat after rolling to choose the direction instead. Characters that start their turn in the area or that enter it for the first time in a round must pass a Hull save or take 4 kinetic damage and be knocked back 2 spaces. Flying characters automatically fail this save, and are forced to land (without taking fall damage) before being knocked prone. They cannot fly on their next turn.</div>",
+        "pilot": false,
+        "synergy_locations": [],
+        "tech_attack": false,
+        "frequency": "Unlimited",
+        "init": "",
+        "trigger": ""
+      }
+    ]
+  },
+  {
+    "id": "bbdb0a11-634f-4738-a32c-5154cd33f686",
+    "name": "Parasite Drones",
+    "source": "HORUS",
+    "license": "CHTHONIAN",
+    "license_id": "58a7e5cd-e8cd-4525-bb98-1ae24d8a7829",
+    "license_level": 2,
+    "effect": "<div>Expend a charge as a quick action to force a hostile character within Sensors to make an Engineering save; on a failure, they are seized by a Parasite Drone, which attaches to the target and shares their space.</div>",
+    "type": "System",
+    "sp": "2",
+    "description": "<div><em>“MAKE YE ATTEMPTS ON MY FORM? HASTEN NOT; ALL THINGS REACH THE TERMINUS, FOR THERE IS NO CHOICE BUT TO SEEK IT. OR PERHAPS YOU DEIGN TO WITNESS INFINITY UNRAVELED?”</em></div>",
+    "tags": [
+      {
+        "id": "tg_limited",
+        "name": "LIMITED {VAL}",
+        "description": "This weapon or system can only be used {VAL} times before it requires a Full Repair. Some Limited systems, like Grenades, describe these uses as “charges”. To use the system, the user expends a charge.",
+        "val": 3
+      },
+      {
+        "id": "tg_unique",
+        "name": "UNIQUE",
+        "description": "This weapon or system cannot be duplicated – each character can only have one copy of it installed at a time."
+      }
+    ],
+    "deployables": [
+      {
+        "name": "Parasite Drone",
+        "type": "Drone",
+        "detail": "<div>As long as a Parasite Drone is attached to a character, you control that character's standard movement, and the drone and the affected character mirror each other's movement (including involuntary movement). The drone cannot be recalled or redeployed while attached.</div><div>Affected hostile characters and their adjacent allies may end the effect by destroying the drone with a successful Engineering save as a quick action.</div>",
+        "size": 0.5,
+        "activation": "Quick",
+        "deactivation": "",
+        "recall": "",
+        "redeploy": "",
+        "instances": 1,
+        "cost": 1,
+        "armor": "",
+        "hp": "5",
+        "evasion": "10",
+        "edef": "10",
+        "heatcap": "",
+        "repcap": "",
+        "sensor_range": "",
+        "tech_attack": "",
+        "save": "",
+        "speed": "",
+        "pilot": false,
+        "mech": false
+      }
+    ]
+  }
+]
