@@ -632,6 +632,24 @@ section .section-header h1 {
 	height: 150px;
 }
 
+.event-content {
+	padding: 0 1em;
+}
+
+.event-content .event-image {
+	float: right;
+	width: 25%;
+	max-height: 200px;
+	object-fit: contain;
+	margin: 0 0 1em 1em;
+}
+
+section.section-container#events-logs .event-content .markdown {
+	height: auto;
+	padding: 0;
+	overflow: visible;
+}
+
 .event a {
 	line-height: 1.5em;
 	font-size: 16px;

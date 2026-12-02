@@ -88,12 +88,14 @@ export default {
 			let filePromises = Object.keys(files).map(path => files[path]());
 			let fileContents = await Promise.all(filePromises);
 			fileContents.forEach(content => {
+				const lines = content.split(/\r?\n/);
 				let event = {};
-				event["title"] = content.split("\n")[0];
-				event["location"] = content.split("\n")[1];
-				event["time"] = content.split("\n")[2];
-				event["thumbnail"] = content.split("\n")[3];
-				event["content"] = content.split("\n").splice(4).join("\n");
+				event["title"] = lines[0];
+				event["location"] = lines[1];
+				event["time"] = lines[2];
+				event["thumbnail"] = lines[3];
+				event["image"] = lines[4] || lines[3];
+				event["content"] = lines.slice(5).join("\n");
 				this.events = [...this.events, event];
 			});
 			this.events = this.events.reverse();

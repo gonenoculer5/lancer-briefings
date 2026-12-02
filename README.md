@@ -63,7 +63,7 @@ This folder holds all of the local image, audio and video assets.
 
 ### src/assets folder
 - `/clocks` - This is where the json for relevant mission or overarching story Clocks are held. You can add and configure clocks by adding or modifying json objects to the list.
-- `/events` - This is where the json for relevant mission or overarching story Clocks are held. You can add and configure clocks by adding or modifying json objects to the list.
+- `/events` - Add one event per Markdown file. The first four lines are the title, location, time, and BEATS thumbnail URL; the fifth line is an optional EVENT LOG image URL (defaults to the thumbnail when omitted). Event text starts on the following line.
 - `/LCPs` - This is where unzipped LCPs will be expected to be read from. I have kept an example of how to create a proper import via `wallflower-data`.
 - `/missions` - This is where the summaries of missions are held. The filename MUST match the `slug` property within the App's data.
 - `/pilots` - This is where the json of pilots (exported from Comp/Con) are held. Filenames MUST match the `callsign` property on pilots.

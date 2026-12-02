@@ -25,12 +25,19 @@
 				<div class="rhombus-back">&nbsp;</div>
 			</div>
 			<div class="section-content-container extra-margins">
-				<div class="event" v-if="selectedEvent.title">
+				<div class="event" v-if="selectedEvent">
 					<div class="name">
 						<h1>{{ selectedEvent.location }} // {{ selectedEvent.time }}</h1>
 						<h2>{{ selectedEvent.title }}</h2>
 					</div>
-					<vue-markdown-it :source="selectedEvent.content" class="markdown" />
+					<div class="event-content">
+						<img
+							v-if="selectedEvent.image"
+							class="event-image"
+							:src="selectedEvent.image"
+							:alt="selectedEvent.title" />
+						<vue-markdown-it :source="selectedEvent.content" class="markdown" />
+					</div>
 				</div>
 			</div>
 		</section>
@@ -58,9 +65,7 @@ export default {
 	},
 	data() {
 		return {
-			selectedEvent:{
-				type: Object,
-			}
+			selectedEvent: null,
 		};
 	},
 	methods: {
