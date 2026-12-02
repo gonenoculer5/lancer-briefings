@@ -4,6 +4,7 @@ import Status from "@/views/StatusView.vue";
 import Pilots from "@/views/PilotsView.vue";
 import Events from "@/views/EventsView.vue";
 import Config from "@/assets/info/general-config.json";
+import Deploy from "@/views/DeployView.vue";
 
 const DEFAULT_TITLE = Config.defaultTitle;
 const routes = [
@@ -31,6 +32,13 @@ const routes = [
 		component: Events,
 		props: true,
 		meta: { title: `${DEFAULT_TITLE} EVENTS LOG` },
+	},
+	{ //Custom addition for the deploy page; meant for deploying to the VTT.
+		path: "/deploy",
+		name: "Deploy",
+		component: Deploy,
+		props: true,
+		meta: { title: `${DEFAULT_TITLE} DEPLOY` },
 	},
 ];
 
